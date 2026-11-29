@@ -27,7 +27,7 @@
       line(length: 100%, stroke: 0.5pt + luma(200))
       v(2pt)
       [© Promise Media and Education, LLC]
-      #h(1fr)
+      h(1fr)
       [Page #counter(page).display() of #counter(page).final().first()]
     }
   )

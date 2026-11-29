@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script type="text/javascript" src="https://payhip.com/payhip.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Behind Things | AP Physics Mastery</title>
+
+            <!-- Unified Root Favicons with Cache Busting -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=3">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png?v=3">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+    
+    <!-- CRITICAL: This links your HTML to the CSS file. 
+         Assumes your CSS file is named exactly 'style.css' and is in the same folder. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 1. UNIFIED NAVIGATION HEADER -->
+    <header class="site-header">
+        <a href="index.html" class="logo">Science Behind <span>Things</span></a>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="index.html#vault" class="active">Kinematics Vault</a></li>
+                <li><a href="methodology.html">Methodology</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- 3 new buttons -->
+
+<style>
+  .physics-store-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 40px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .product-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(15, 37, 55, 0.05);
+  }
+  .product-card.featured {
+    border: 2px solid #d97706;
+    background: #fffbeb;
+    position: relative;
+  }
+  .badge {
+    background: #0f2537;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  .product-card.featured .badge {
+    background: #d97706;
+  }
+  .product-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f2537;
+    margin: 0 0 8px 0;
+  }
+  .product-price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0f2537;
+    margin: 8px 0 14px 0;
+  }
+  .product-price span {
+    font-size: 15px;
+    font-weight: 400;
+    color: #64748b;
+    text-decoration: line-through;
+    margin-left: 6px;
+  }
+  .product-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.6;
+  }
+  .product-features li::before {
+    content: "✓ ";
+    color: #059669;
+    font-weight: bold;
+  }
+  .buy-btn {
+    display: block;
+    text-align: center;
+    background: #0f2537;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 16px;
+    border-radius: 6px;
+    transition: background 0.2s;
+  }
+  .buy-btn:hover {
+    background: #1e3a5f;
+  }
+  .product-card.featured .buy-btn {
+    background: #d97706;
+  }
+  .product-card.featured .buy-btn:hover {
+    background: #b45309;
+  }
+</style>
+
+<style>
+  .physics-store-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    max-width: 1050px;
+    margin: 36px auto;
+    padding: 0 12px;
+  }
+  .product-card {
+    background: #0f2537;
+    border: 1px solid #1e3a5f;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .product-card:hover {
+    transform: translateY(-3px);
+    border-color: #38bdf8;
+  }
+  .product-card.featured {
+    border: 2px solid #d97706;
+    background: #132c42;
+  }
+  .product-badge {
+    background: #1e3a5f;
+    color: #38bdf8;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .product-card.featured .product-badge {
+    background: #d97706;
+    color: #ffffff;
+  }
+  .product-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f8fafc;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+  }
+  .product-price {
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 8px 0 16px 0;
+  }
+  .product-price span {
+    font-size: 15px;
+    font-weight: 400;
+    color: #94a3b8;
+    text-decoration: line-through;
+    margin-left: 6px;
+  }
+  .product-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px 0;
+    font-size: 14px;
+    color: #cbd5e1;
+    line-height: 1.65;
+  }
+  .product-features li {
+    margin-bottom: 6px;
+  }
+  .product-features li::before {
+    content: "✓ ";
+    color: #10b981;
+    font-weight: bold;
+  }
+  .store-buy-btn {
+    display: block;
+    text-align: center;
+    background: #1e3a5f;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 13px 16px;
+    border-radius: 6px;
+    border: 1px solid #38bdf8;
+    transition: background 0.2s ease;
+  }
+  .store-buy-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+  }
+  .product-card.featured .store-buy-btn {
+    background: #d97706;
+    border-color: #f59e0b;
+    color: #ffffff;
+  }
+  .product-card.featured .store-buy-btn:hover {
+    background: #b45309;
+  }
+</style>
+
+<div class="physics-store-grid">
+  
+<!-- PRODUCT 1: UNIT 2 DRAG FORCE -->
+  <div class="product-card">
+    <div>
+      <span class="product-badge">Unit 2 • Rapid Guide</span>
+      <h3 class="product-title">Drag Force & Differential Equations</h3>
+      <div class="product-price">$9 <span>$15</span></div>
+      <ul class="product-features">
+        <li>2-Page Exam Bottleneck Sheet</li>
+        <li>Linear (-bv) & Quadratic (-cv²) Calculus</li>
+        <li>15-Second Terminal Velocity Shortcuts</li>
+        <li>Instant Printable PDF Download</li>
+      </ul>
+    </div>
+    <a href="https://payhip.com/b/JSr2n" class="store-buy-btn" target="_blank" rel="noopener">Get Unit 2 Guide →</a>
+  </div>
+
+  <!-- PRODUCT 2: UNIT 3 POTENTIAL ENERGY -->
+  <div class="product-card">
+    <div>
+      <span class="product-badge">Unit 3 • Exam Blueprint</span>
+      <h3 class="product-title">Potential Energy Curves U(x)</h3>
+      <div class="product-price">$12 <span>$19</span></div>
+      <ul class="product-features">
+        <li>4-Page Calculus & Graph Blueprint</li>
+        <li>Fx = -dU/dx & Stability Rules</li>
+        <li>Turning Points & Lennard-Jones U(r)</li>
+        <li>Worked AP FRQ + Scoring Rubric</li>
+      </ul>
+    </div>
+    <a href="https://payhip.com/b/tL63x" class="store-buy-btn" target="_blank" rel="noopener">Get Unit 3 Guide →</a>
+  </div>
+
+  <!-- PRODUCT 3: UNIT 1 MASTERY VAULT -->
+  <div class="product-card featured">
+    <div>
+      <span class="product-badge">Most Comprehensive</span>
+      <h3 class="product-title">Unit 1 Kinematics Mastery Vault</h3>
+      <div class="product-price">$49 <span>$79</span></div>
+      <ul class="product-features">
+        <li>Complete 21-Page Calculus-Based Guide</li>
+        <li>Variable Acceleration & Integration Traps</li>
+        <li>Step-by-Step FRQ Derivations & Rubrics</li>
+        <li>Plain-English Explanations + Student FAQ</li>
+      </ul>
+    </div>
+    <a href="https://payhip.com/b/oNaA3" class="store-buy-btn" target="_blank" rel="noopener">Get Full Unit 1 Vault →</a>
+  </div>
+
+    <!-- PRODUCT 4: UNITS 1–3 COMPLETE BUNDLE -->
+  <div class="product-card featured">
+    <div>
+      <span class="product-badge">Best Value • Save $11</span>
+      <h3 class="product-title">Units 1–3 Complete Exam Mastery Pack</h3>
+      <div class="product-price">$59 <span>$70</span></div>
+      <ul class="product-features">
+        <li>All 3 Study Guides (27 Pages Total)</li>
+        <li>Unit 1 Vault + Unit 2 Drag + Unit 3 U(x)</li>
+        <li>Every Calculus Derivation & FRQ Rubric</li>
+        <li>Instant Download • Lifetime Access</li>
+      </ul>
+    </div>
+    <a href="https://payhip.com/b/2djmT" class="store-buy-btn" target="_blank" rel="noopener">Get Complete Bundle →</a>
+  </div>
+
+    <!-- PRODUCT 5: UNIT 4 (Center of Mass, Impulse & Momentum) -->
+  <div class="product-card">
+    <div>
+      <span class="product-badge">UNIT 4 • EXAM BLUEPRINT</span>
+      <h3 class="product-title">Center of Mass, Impulse & Momentum</h3>
+      <div class="product-price">$10 <span>$17</span></div>
+      <ul class="product-features">
+        <li>✓ 3-Page Calculus & Collision Blueprint</li>
+        <li>✓ Non-Uniform Density (∫ x dm) Setups</li>
+        <li>✓ Impulse-Momentum & Vector Sign Traps</li>
+        <li>✓ 2 Worked AP FRQs (Rod & Pendulum)</li>
+      </ul>
+    </div>
+    <a href="https://payhip.com/b/orTcR" class="store-buy-btn" target="_blank" rel="noopener">Get Unit 4 Guide →</a>
+  </div>
+
+</div>
+
+<!-- END STORE -->
+
+<!-- 4. MEET THE ARCHITECT SECTION -->
+<section id="about" class="features">
+    <div class="container">
+        <h2 class="section-title">Behind the Vault</h2>
+        <p class="subtitle" style="margin-top: -2.5rem; margin-bottom: 3rem;">Engineered by an Academic Purist, Not AI Utilities.</p>
+        
+        <div class="grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+            <!-- Premium Unified Authority Card -->
+            <div class="card" style="border-left: 4px solid var(--accent-blue);">
+                <!-- Replace the 🔬 div with this image configuration -->
+<div class="creator-avatar-container" style="margin-bottom: 1.5rem;">
+    <img src="images/avatar.png" alt="Curriculum Architect" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-blue); background-color: var(--surface-color);">
+</div>
+
+                <h3>Meet the Curriculum Architect</h3>
+                <p class="post-meta" style="color: var(--accent-blue); margin-bottom: 1rem; font-weight: 600;">Veteran STEM Educator & Physics Purist</p>
+                
+                <p style="margin-bottom: 1.25rem;">
+                    Hey, I'm the creator of Science Behind Things. I built the Kinematics Vault because I grew tired of seeing ambitious students stall out by relying on broken, hallucinating AI models or hand-waving solution manuals that skip the most critical steps.
+                </p>
+                
+                <p style="margin-bottom: 1.25rem;">
+                    My background spans the entire mathematical and scientific landscape. Having taught grades 5 through 12 across <strong>Algebra, Precalculus, AP Calculus, Physics, and AP Physics</strong>, I know exactly where the conceptual disconnect happens when students transition to calculus-based classical mechanics. 
+                </p>
+
+                <p style="margin-bottom: 1.5rem;">
+                    With an advanced academic track including <strong>Physics I-III, Calculus I-III, Differential Equations, Linear Algebra, and Chemistry</strong>, every single derivation in this vault is engineered with mathematical completeness. I don't use shortcuts, and I don't compromise on rigor. This is the exact blueprint I wish my students had from day one.
+                </p>
+
+                <!-- Micro trust badges built into the card -->
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.8rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">
+                    <span style="background: rgba(56, 189, 248, 0.1); color: var(--accent-blue); padding: 0.25rem 0.75rem; border-radius: 4px;">✓ AP Physics Expertise</span>
+                    <span style="background: rgba(56, 189, 248, 0.1); color: var(--accent-blue); padding: 0.25rem 0.75rem; border-radius: 4px;">✓ Advanced Calculus Verified</span>
+                    <span style="background: rgba(56, 189, 248, 0.1); color: var(--accent-blue); padding: 0.25rem 0.75rem; border-radius: 4px;">✓ First-Principles Only</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+
+<footer style="margin-top: 4rem; padding: 2rem 1rem; border-top: 1px solid #1e293b; text-align: center; font-size: 0.9rem; color: #94a3b8;">
+  <p style="margin-bottom: 0.5rem;">© 2026 Promise Media and Education, LLC. All Rights Reserved.</p>
+  <p>
+    Have a physics paradox? 
+    <a href="bookshelf.html" style="color: #38bdf8; text-decoration: none; border-bottom: 1px solid rgba(56, 189, 248, 0.4);">Explore the Caleb &amp; Vance Files</a> 
+    &nbsp;|&nbsp; 
+    Student Support: <a href="mailto:support@sciencebehindthings.com" style="color: #94a3b8; text-decoration: none;">support@sciencebehindthings.com</a>
+  </p>
+</footer>
+
+<!-- Cloudflare Web Analytics -->
+ <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "18471946199e42c2b56fd791f05cd3cb"}'>
+ </script>
+<!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
