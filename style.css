@@ -153,14 +153,15 @@ header nav a.active, .nav-link.active, .main-nav a.active, .nav-links a.active {
 }
 
 .btn-secondary {
-    background-color: transparent;
-    color: var(--accent-blue);
-    border: 1px solid var(--border-color);
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border: 1px solid #3b82f6;
+  padding: 0.7rem 1.25rem;
+  width: 100%;
 }
 
 .btn-secondary:hover {
-    background-color: rgba(31, 41, 55, 0.5);
-    border-color: var(--text-primary);
+  background: rgba(59, 130, 246, 0.25);
 }
 
 /* ==========================================================================
@@ -981,15 +982,26 @@ body {
 }
 
 .btn-secondary {
-  background: #eff6ff;
-  color: var(--accent-primary);
-  border: 1px solid #bfdbfe;
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border: 1px solid #3b82f6;
   padding: 0.7rem 1.25rem;
   width: 100%;
 }
 
 .btn-secondary:hover {
-  background: #dbeafe;
+  background: rgba(59, 130, 246, 0.25);
+}
+
+.btn-small {
+  background: #334155;
+  color: #f8fafc;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.85rem;
+}
+
+.btn-small:hover {
+  background: #475569;
 }
 
 .btn-small {
