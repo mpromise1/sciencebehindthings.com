@@ -1,167 +1,188 @@
-// unit4_cover.typ — Payhip Product Thumbnail (4:3 Ratio, 1600x1200 equivalent)
-#let brand-navy = rgb("#1B365D")
-#let brand-gold = rgb("#C59B27")
-#let box-bg = rgb("#F4F6F9")
-
 #set page(
-  width: 800pt,
-  height: 600pt,
+  width: 1280pt,
+  height: 720pt,
   margin: 0pt,
-  fill: rgb("#E9EEF5"),
+  fill: rgb("#0b192c"),
 )
 
-#set text(font: "New Computer Modern", fill: rgb("#1A1A1A"))
+#set text(font: "New Computer Modern", fill: white)
 
-// Decorative Geometric Background Accents
-#place(
-  top + right,
-  dx: 80pt,
-  dy: -80pt,
-  circle(radius: 220pt, fill: brand-navy.transparentize(92%))
-)
-#place(
-  bottom + left,
-  dx: -60pt,
-  dy: 60pt,
-  circle(radius: 180pt, fill: brand-gold.transparentize(88%))
-)
-
-#grid(
-  columns: (1.15fr, 0.85fr),
-  gutter: 24pt,
-  inset: 44pt,
-
-  // LEFT COLUMN: Sales Hook & Value Bullets
-  align(horizon)[
-    // Top Brand Pill
-    #box(
-      fill: brand-navy,
-      radius: 4pt,
-      inset: (x: 10pt, y: 5pt),
-      text(fill: brand-gold, weight: "bold", size: 11pt, tracking: 0.8pt)[
-        AP PHYSICS C: MECHANICS • PDF GUIDE
+// Subtle outer border frame matching your dark card aesthetic
+#box(
+  width: 100%,
+  height: 100%,
+  inset: 56pt,
+)[
+  // TOP HEADER ROW: Orange Badge + Website Tag
+  #grid(
+    columns: (1fr, auto),
+    align: horizon,
+    [
+      #box(
+        fill: rgb("#f59e0b"),
+        inset: (x: 16pt, y: 8pt),
+        radius: 4pt,
+      )[
+        #text(size: 16pt, weight: "bold", fill: rgb("#0b192c"), tracking: 0.8pt)[
+          AP PHYSICS C: MECHANICS — UNIT 4
+        ]
       ]
-    )
-    #v(14pt)
-
-    // Main Headline
-    #text(fill: brand-navy, weight: "bold", size: 34pt)[
-      Unit 4: Systems of Particles & Linear Momentum
+    ],
+    [
+      #text(size: 16pt, weight: "bold", fill: rgb("#94a3b8"), tracking: 1.2pt)[
+        SCIENCEBEHINDTHINGS.COM
+      ]
     ]
-    #v(12pt)
+  )
 
-    // Subheadline
-    #text(fill: luma(60), size: 15pt)[
-      Calculus-based derivations, exam traps, and step-by-step FRQs on 3 high-yield pages.
-    ]
-    #v(20pt)
+  #v(28pt)
 
-    // 3 Key Takeaways
-    #set text(size: 13.5pt, fill: rgb("#1A1A1A"))
-    #stack(
-      spacing: 10pt,
-      [#text(fill: brand-gold, weight: "bold")[▸] *Center of Mass* ($integral x dif m$ & non-uniform densities)],
-      [#text(fill: brand-gold, weight: "bold")[▸] *Impulse-Momentum* ($sum vec(F)_("ext") = (d vec(p)) / (d t)$ & $F$-$t$ integrals)],
-      [#text(fill: brand-gold, weight: "bold")[▸] *Worked FRQs* (Non-uniform rod & ballistic pendulum)],
-    )
-    #v(26pt)
+  // MAIN TITLE
+  #text(size: 46pt, weight: "bold", fill: white)[
+    Systems of Particles & Linear Momentum
+  ]
 
-    // Footer Brand Signature
-    #line(length: 85%, stroke: 1pt + brand-gold)
-    #v(6pt)
-    #text(fill: brand-navy, weight: "bold", size: 12pt)[ScienceBehindThings.com]
-    #text(fill: luma(90), size: 11pt)[  |  Promise Media and Education]
-  ],
+  #v(12pt)
 
-  // RIGHT COLUMN: Stylized Document Mockup Card
-  align(horizon + center)[
-    #box(
-      width: 280pt,
-      height: 365pt,
-      fill: white,
-      radius: 6pt,
-      stroke: 1.5pt + luma(190),
-      inset: 16pt,
+  // SUBTITLE
+  #text(size: 23pt, fill: rgb("#cbd5e1"))[
+    Center of Mass Integration, Variable-Force Impulse & 2D Elastic/Inelastic Collisions
+  ]
+
+  #v(34pt)
+
+  // LOWER VISUAL PANEL (Matching the framed graph/diagram cards in Units 1–3)
+  #box(
+    width: 100%,
+    height: 350pt,
+    fill: rgb("#0f233c"),
+    stroke: 1.5pt + rgb("#1e3a5f"),
+    radius: 8pt,
+    inset: 28pt,
+  )[
+    #grid(
+      columns: (1.35fr, 1fr),
+      gutter: 32pt,
+      align: horizon,
+
+      // LEFT: Impulse F(t) Area Under Curve Plot
       [
-        // Mini Navy Banner
-        #block(
-          width: 100%,
-          fill: brand-navy,
-          inset: 10pt,
-          radius: 3pt,
-          [
-            #text(fill: brand-gold, weight: "bold", size: 6.5pt)[AP PHYSICS C: MECHANICS] \
-            #text(fill: white, weight: "bold", size: 11pt)[Unit 4: Impulse & Momentum]
+        #box(width: 100%, height: 100%)[
+          // Plot axes and shaded impulse curve using Typst vector primitives
+          #place(top + left, dx: 10pt, dy: 4pt)[
+            #text(size: 17pt, weight: "bold", fill: rgb("#38bdf8"))[
+              Variable Force Impulse: $J = integral_(t_1)^(t_2) F(t) dif t = Delta p$
+            ]
           ]
-        )
-        #v(8pt)
 
-        // Mini Gold Overview Box
-        #block(
-          width: 100%,
-          fill: rgb("#F8F9FA"),
-          stroke: (top: 1.5pt + brand-gold),
-          inset: 7pt,
-          text(size: 7pt, fill: luma(50))[
-            *Unit Overview:* Multi-body systems, non-uniform mass integrals, and 1D/2D collision laws.
+          // Y-axis
+          #place(bottom + left, dx: 45pt, dy: -36pt)[
+            #line(start: (0pt, 0pt), end: (0pt, -210pt), stroke: 2pt + rgb("#94a3b8"))
           ]
-        )
-        #v(8pt)
-
-        // Mini Key Law Box
-        #block(
-          width: 100%,
-          fill: box-bg,
-          stroke: (left: 2pt + brand-navy),
-          inset: 8pt,
-          [
-            #text(fill: brand-navy, weight: "bold", size: 7.5pt)[Impulse-Momentum Theorem]
-            #align(center, text(size: 8.5pt)[
-              $ vec(J) = integral_(t_1)^(t_2) sum vec(F)_("ext") dif t = Delta vec(p) $
-            ])
+          // X-axis
+          #place(bottom + left, dx: 45pt, dy: -36pt)[
+            #line(start: (0pt, 0pt), end: (520pt, 0pt), stroke: 2pt + rgb("#94a3b8"))
           ]
-        )
-        #v(8pt)
 
-        // Mini Exam Trap Box
-        #block(
-          width: 100%,
-          fill: rgb("#FFF8E7"),
-          stroke: (left: 2pt + brand-gold),
-          inset: 7pt,
-          text(size: 6.8pt)[
-            #text(fill: rgb("#8A6800"), weight: "bold")[AP Exam Trap:] Impulse and momentum are vectors—track positive and negative signs!
+          // Axis labels
+          #place(top + left, dx: 10pt, dy: 48pt)[
+            #text(size: 16pt, fill: rgb("#cbd5e1"))[$F(t)$]
           ]
-        )
-        #v(8pt)
+          #place(bottom + left, dx: 575pt, dy: -28pt)[
+            #text(size: 16pt, fill: rgb("#cbd5e1"))[$t$]
+          ]
 
-        // Mini FRQ Box
-        #block(
-          width: 100%,
-          stroke: 0.75pt + luma(200),
-          radius: 3pt,
-          clip: true,
-          [
-            #block(width: 100%, fill: brand-navy, inset: 4pt, text(fill: white, weight: "bold", size: 6.5pt)[AP FRQ • BALLISTIC PENDULUM])
-            #block(width: 100%, inset: 6pt, text(size: 6.8pt)[
-              $ m v_0 = (m + M) v_f arrow.r.double h = v_f^2 / (2 g) $
-            ])
+          // Shaded impulse curve (bell-shaped collision pulse)
+          #place(bottom + left, dx: 45pt, dy: -36pt)[
+            #curve(
+              fill: rgb("#f59e0b").transparentize(72%),
+              stroke: 3.5pt + rgb("#f59e0b"),
+              curve.move((35pt, 0pt)),
+              curve.cubic((115pt, -5pt), (165pt, -185pt), (245pt, -185pt)),
+              curve.cubic((325pt, -185pt), (375pt, -5pt), (455pt, 0pt)),
+              curve.close(),
+            )
+          ]
+
+          // Peak force dashed line & Area annotation
+          #place(bottom + left, dx: 45pt, dy: -221pt)[
+            #line(start: (0pt, 0pt), end: (245pt, 0pt), stroke: (paint: rgb("#38bdf8"), thickness: 1.5pt, dash: "dashed"))
+          ]
+          #place(bottom + left, dx: 12pt, dy: -214pt)[
+            #text(size: 15pt, fill: rgb("#38bdf8"))[$F_("max")$]
+          ]
+          #place(bottom + left, dx: 215pt, dy: -95pt)[
+            #text(size: 17pt, weight: "bold", fill: rgb("#fde68a"))[
+              Area = $Delta p$
+            ]
+          ]
+        ]
+      ],
+
+      // RIGHT: Key Calculus Equations & Exam Checkpoints
+      [
+        #stack(
+          dir: ttb,
+          spacing: 16pt,
+          box(
+            width: 100%,
+            fill: rgb("#0b192c"),
+            stroke: 1pt + rgb("#1e3a5f"),
+            inset: 14pt,
+            radius: 6pt,
+          )[
+            #text(size: 15pt, weight: "bold", fill: rgb("#f59e0b"))[CENTER OF MASS (CONTINUOUS)]
+            #v(4pt)
+            #text(size: 19pt, fill: white)[
+              $x_("cm") = 1/M integral x dif m$
+            ]
+          ],
+          box(
+            width: 100%,
+            fill: rgb("#0b192c"),
+            stroke: 1pt + rgb("#1e3a5f"),
+            inset: 14pt,
+            radius: 6pt,
+          )[
+            #text(size: 15pt, weight: "bold", fill: rgb("#38bdf8"))[CONSERVATION OF MOMENTUM]
+            #v(4pt)
+            #text(size: 19pt, fill: white)[
+              $arrow(F)_("ext, net") = (dif arrow(P)_("sys"))/(dif t) = 0$
+            ]
+          ],
+          box(
+            width: 100%,
+            fill: rgb("#0b192c"),
+            stroke: 1pt + rgb("#1e3a5f"),
+            inset: 14pt,
+            radius: 6pt,
+          )[
+            #text(size: 15pt, weight: "bold", fill: rgb("#34d399"))[1D ELASTIC COLLISION SHORTCUT]
+            #v(4pt)
+            #text(size: 19pt, fill: white)[
+              $v_(1i) - v_(2i) = -(v_(1f) - v_(2f))$
+            ]
           ]
         )
       ]
-    )
-
-    // Floating Badge at Bottom of Mockup
-    #place(
-      bottom + center,
-      dy: -38pt,
-      box(
-        fill: brand-gold,
-        radius: 20pt,
-        inset: (x: 16pt, y: 7pt),
-        stroke: 1.5pt + white,
-        text(fill: brand-navy, weight: "bold", size: 11pt)[INSTANT DIGITAL DOWNLOAD]
-      )
     )
   ]
-)
+
+  #v(18pt)
+
+  // BOTTOM FOOTER BAR
+  #grid(
+    columns: (1fr, auto),
+    align: horizon,
+    [
+      #text(size: 15pt, weight: "bold", fill: rgb("#94a3b8"), tracking: 0.6pt)[
+        PROMISE MEDIA AND EDUCATION, LLC  •  4-PAGE PRINTABLE MASTER GUIDE
+      ]
+    ],
+    [
+      #text(size: 15pt, weight: "bold", fill: rgb("#f59e0b"))[
+        CALCULUS-BASED AP PHYSICS C
+      ]
+    ]
+  )
+]
