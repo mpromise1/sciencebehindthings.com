@@ -7,22 +7,6 @@
     box-sizing: border-box;
 }
 
-:root {
-    --bg-dark: #060814;       /* Deep slate/midnight theme baseline */
-    --bg-card: #111827;       /* Card/Surface container background */
-    --border-color: #1f293b;  /* Clean slate structural borders */
-    --text-primary: #cbd5e1;  /* Soft, accessible main text */
-    --text-muted: #64748b;     /* Structural fallback descriptions */
-    --accent-blue: #38bdf8;   /* Anchor tracking/metric cyan highlight */
-    --accent-glow: #0ea5e9;   /* Saturated button actions */
-    --accent-hover: #0284c7;  /* High-contrast active hover states */
-    --success-color: #10b981; /* High-integrity confirmation tags */
-    --tag-amber: #fbbf24;     /* In-development indicators */
-    --white: #ffffff;
-    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --max-width: 1200px;
-}
-
 body {
     background-color: var(--bg-dark);
     color: var(--text-primary);
@@ -764,18 +748,6 @@ header nav a.active, .nav-link.active, .main-nav a.active, .nav-links a.active {
   .product-card.featured .store-buy-btn:hover {
     background: #b45309;
   }
-
-:root {
-  --bg-page: #f8fafc;
-  --bg-card: #ffffff;
-  --bg-subtle: #f1f5f9;
-  --text-main: #0f172a;
-  --text-muted: #475569;
-  --accent-primary: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-gold: #d97706;
-  --border-light: #e2e8f0;
-}
 
 * {
   box-sizing: border-box;
