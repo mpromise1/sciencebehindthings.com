@@ -72,7 +72,7 @@
 
   // SUBTITLE
   #text(size: 22pt, fill: rgb("#cbd5e1"))[
-    Momentum Collisions, Rotational Dynamics, Rolling Motion, SHM & Orbital Gravitation
+    Rotational Dynamics, Rolling Motion, SHM & Orbital Gravitation
   ]
 
   #v(30pt)
@@ -93,13 +93,6 @@
       grid(
         columns: (1fr, 1fr, 1fr, 1fr),
         gutter: 16pt,
-        sem2_unit_card(
-          "4",
-          "Linear Momentum",
-          "Center of Mass Integration, Impulse Curves & 2D Collisions",
-          [$J = integral F(t) dif t = Delta p$],
-          rgb("#f59e0b"),
-        ),
         sem2_unit_card(
           "5",
           "Torque & Rotation",
