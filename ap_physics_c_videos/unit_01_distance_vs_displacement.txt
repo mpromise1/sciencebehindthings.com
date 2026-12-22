@@ -1,0 +1,8 @@
+[0:00-0:08 | Intro & Graph Setup]
+One of the fastest ways to lose points on AP Physics C Kinematics is confusing net displacement with total distance traveled. Look at our particle starting at x equals 2meters with velocity v of t equals 3t squared minus 12t plus 9.
+[0:08-0:18 | Finding Turning Points]
+Step one is always setting velocity equal to zero to find turning points. Factoring gives t equals 1 second and t equals 3 seconds -- meaning our particle reverses direction twice.
+[0:18-0:32 | Watching the 3 Segments]
+From zero to 1 second, velocity is positive, moving the particle 4 meters forward to x equals 6. From 1 to 3 seconds, velocity turns negative, pulling it 4 meters backward to x equals 2. Finally, from 3 to 4 seconds, it moves 4 meters forward again.
+[0:32-0:55 | Final Integral Takeaway]
+The signed integral gives net displacement -- just plus 4 meters from start to finish. To get total distance, integrate the absolute value of velocity by adding the magnitude of every segment: 4 plus 4 plus 4 equals 12 meters.

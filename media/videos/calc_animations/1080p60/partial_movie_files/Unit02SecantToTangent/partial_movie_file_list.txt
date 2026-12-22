@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit02SecantToTangent/1003894338_1440462137_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit02SecantToTangent/1312478325_1316033780_2916828949.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit02SecantToTangent/1312478325_169089902_3850461796.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit02SecantToTangent/1312478325_2472188448_1813345629.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit02SecantToTangent/1312478325_170846798_3602433875.mp4'

@@ -1,224 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AP Physics C: Mechanics Study Vaults | Science Behind Things</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Physics C & AP Calculus Mastery Vaults | Science Behind Things</title>
+  <style>
+    :root {
+      --navy: #0f172a; --slate-dark: #1e293b; --slate-mid: #475569;
+      --bg-light: #f8fafc; --border: #cbd5e1; --gold: #f59e0b; --cyan: #0284c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; color: var(--navy); background: var(--bg-light); line-height: 1.55; }
+    a { text-decoration: none; color: inherit; }
+    .nav { background: var(--navy); color: #fff; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #1e293b; }
+    .nav-brand { font-weight: 800; font-size: 1.05rem; letter-spacing: 0.4px; color: var(--gold); }
+    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; color: #cbd5e1; }
+    .nav-links a:hover { color: #fff; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 54px 6% 48px; text-align: center; }
+    .hero-tag { color: var(--gold); font-weight: 700; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+    .hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 900; max-width: 860px; margin: 0 auto 14px; line-height: 1.15; }
+    .hero p { color: #cbd5e1; max-width: 720px; margin: 0 auto 28px; font-size: 1.02rem; }
+    .free-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; max-width: 1080px; margin: 0 auto; }
+    .free-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); border-radius: 10px; padding: 16px; text-align: left; display: flex; flex-direction: column; justify-content: space-between; }
+    .free-badge { display: inline-block; font-size: 0.72rem; font-weight: 800; padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; text-transform: uppercase; }
+    .badge-gold { background: var(--gold); color: var(--navy); }
+    .badge-cyan { background: #38bdf8; color: var(--navy); }
+    .free-card h3 { font-size: 0.98rem; margin-bottom: 6px; color: #fff; }
+    .free-card p { font-size: 0.82rem; color: #cbd5e1; margin-bottom: 12px; }
+    .btn-free { display: block; text-align: center; padding: 9px 12px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-cyan { background: #38bdf8; color: var(--navy); }
+    .tabs-bar { background: #fff; border-bottom: 1px solid var(--border); padding: 14px 6%; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; position: sticky; top: 52px; z-index: 40; }
+    .tab-btn { padding: 10px 18px; border-radius: 8px; border: 1.5px solid var(--border); background: #fff; font-weight: 700; font-size: 0.9rem; cursor: pointer; color: var(--slate-dark); transition: all 0.15s; }
+    .tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .container { max-width: 1140px; margin: 0 auto; padding: 38px 6% 64px; }
+    .course-panel { display: none; }
+    .course-panel.active { display: block; }
+    .section-title { font-size: 1.45rem; font-weight: 800; margin: 28px 0 14px; border-left: 4px solid var(--gold); padding-left: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card.featured { border: 2px solid var(--gold); box-shadow: 0 8px 24px rgba(15,23,42,0.08); }
+    .kicker { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.8px; color: var(--cyan); text-transform: uppercase; margin-bottom: 4px; }
+    .card h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; }
+    .card ul { margin: 10px 0 16px 18px; font-size: 0.88rem; color: var(--slate-dark); }
+    .card li { margin-bottom: 4px; }
+    .price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+    .price { font-size: 1.65rem; font-weight: 900; color: var(--navy); }
+    .strike { font-size: 0.95rem; color: #94a3b8; text-decoration: line-through; }
+    .btn-buy { display: block; text-align: center; background: var(--navy); color: #fff; padding: 11px 14px; border-radius: 7px; font-weight: 700; font-size: 0.9rem; }
+    .btn-buy.gold { background: var(--gold); color: var(--navy); }
+    .promo-strip { background: #fffbeb; border: 1px solid #fcd34d; border-radius: 8px; padding: 12px 16px; margin-bottom: 22px; font-size: 0.9rem; }
+    footer { background: var(--navy); color: #94a3b8; text-align: center; padding: 28px 6%; font-size: 0.85rem; }
+  </style>
 </head>
 <body>
+  <nav class="nav">
+    <div class="nav-brand">SCIENCE BEHIND THINGS</div>
+    <div class="nav-links">
+      <a href="#store" onclick="switchCourse('mech')">Mechanics</a>
+      <a href="#store" onclick="switchCourse('em')">E&amp;M</a>
+      <a href="#store" onclick="switchCourse('calc-ab')">Calc AB</a>
+      <a href="#store" onclick="switchCourse('calc-bc')">Calc BC</a>
+    </div>
+  </nav>
 
-  <!-- SITE HEADER & NAVIGATION -->
-  <header class="site-header">
-    <a href="index.html" class="brand-title">Science Behind <span>Things</span></a>
-    <nav class="site-nav" aria-label="Primary Navigation">
-      <a href="index.html" class="active">Mechanics Vaults</a>
-      <a href="methodology.html">Methodology</a>
-      <a href="about.html">About</a>
-    </nav>
+  <header class="hero">
+    <div class="hero-tag">First-Principles AP STEM Mastery Vaults</div>
+    <h1>Zero Skipped Steps. Official-Style Reader Rubrics. Built for a 5.</h1>
+    <p>Download any of our four <strong>$0 Exam Survival Kits</strong> (tear-out formula sheets + top score killers + timed diagnostic FRQ) or unlock complete unit-by-unit mastery systems.</p>
+
+
+<!-- ===================================================================== -->
+<!-- FEATURED UNIT 01 VIDEO PREVIEW (PLACE ABOVE COMPLETE 7-UNIT VAULT)    -->
+<!-- ===================================================================== -->
+<section class="video-preview-section" aria-labelledby="video-preview-heading">
+  <div class="video-preview-card">
+    <div class="video-preview-header">
+      <span class="video-badge">FREE 65-SECOND VISUAL PREVIEW • UNIT 01</span>
+      <h2 id="video-preview-heading">See How First-Principles Calculus Clicks</h2>
+      <p>Watch a 1-minute sample breakdown of turning-point distance vs. net displacement before exploring the full curriculum below.</p>
+    </div>
+
+    <div class="video-responsive-wrapper">
+      <iframe
+        src="https://youtu.be/Geobt91cPDU"
+        title="AP Physics C: Displacement vs. Total Distance (Turning-Point Calculus)"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="video-preview-footer">
+      <span><strong>Equation covered:</strong> $v(t) = 3t^2 - 12t + 9$ on $[0, 4\text{ s}]$</span>
+      <span class="video-dot">•</span>
+      <span><strong>Result:</strong> $\Delta x = +4.0\text{ m}$ vs. $d = 12.0\text{ m}$</span>
+    </div>
+  </div>
+</section>
+
+
+    <div class="free-grid">
+      <div class="free-card">
+        <div><span class="free-badge badge-gold">Free $0 Kit</span><h3>AP Physics C: Mechanics</h3><p>2-page formula sheets, Top 10 score killers &amp; diagnostic FRQ.</p></div>
+        <a class="btn-free btn-gold" href="https://payhip.com" target="_blank">Download Free PDF ($0) &rarr;</a>
+      </div>
+      <div class="free-card">
+        <div><span class="free-badge badge-cyan">Free $0 Kit</span><h3>AP Physics C: E&amp;M</h3><p>Gauss/Ampere/Maxwell sheets, Top 10 killers &amp; diagnostic FRQ.</p></div>
+        <a class="btn-free btn-cyan" href="https://payhip.com" target="_blank">Download Free PDF ($0) &rarr;</a>
+      </div>
+      <div class="free-card">
+        <div><span class="free-badge badge-gold">Free $0 Kit</span><h3>AP Calculus AB</h3><p>Limits, derivatives &amp; integrals sheets + timed FRQ rubric.</p></div>
+        <a class="btn-free btn-gold" href="https://payhip.com" target="_blank">Download Free PDF ($0) &rarr;</a>
+      </div>
+      <div class="free-card">
+        <div><span class="free-badge badge-cyan">Free $0 Kit</span><h3>AP Calculus BC</h3><p>Parametric, polar &amp; Taylor series sheets + timed FRQ rubric.</p></div>
+        <a class="btn-free btn-cyan" href="https://payhip.com" target="_blank">Download Free PDF ($0) &rarr;</a>
+      </div>
+    </div>
   </header>
 
-  <main class="store-container">
-    <section class="page-intro">
-      <h1>AP Physics C: Mechanics Mastery Vaults</h1>
-      <p>First-principles calculus derivations, zero skipped steps, and dual-unit verification (US Customary &amp; SI) built to help you master classical mechanics.</p>
-    </section>
-
-    <!-- 1. COMPLETE 7-UNIT VAULT (HERO ANCHOR - ORANGE FEATURED STYLE) -->
-    <section class="hero-vault" aria-label="Complete 7-Unit Master Vault">
-      <div class="hero-info">
-        <span class="pill-badge pill-orange">MOST COMPREHENSIVE &bull; COMPLETE CURRICULUM</span>
-        <h2>Complete AP Physics C: Mechanics Vault (Units 1&ndash;7)</h2>
-        <p>Every derivation, step-by-step FRQ breakdown, and boundary-condition checklist across all seven units of AP Physics C: Mechanics.</p>
-        <ul class="feature-list">
-          <li>All 7 Full-Unit Calculus-Based Guides</li>
-          <li>First-Principles Derivations &amp; Proofs</li>
-          <li>Step-by-Step FRQ Rubrics &amp; Traps</li>
-          <li>Dual-Unit Verification Checks</li>
-        </ul>
+  <div class="tabs-bar" id="store">
+    <button class="tab-btn active" id="tab-mech" onclick="switchCourse('mech')">AP Physics C: Mechanics (Units 1–7)</button>
+    <button class="tab-btn" id="tab-em" onclick="switchCourse('em')">AP Physics C: E&amp;M (Units 8–14)</button>
+    <button class="tab-btn" id="tab-calc-ab" onclick="switchCourse('calc-ab')">AP Calculus AB (Units 1–8)</button>
+    <button class="tab-btn" id="tab-calc-bc" onclick="switchCourse('calc-bc')">AP Calculus BC (Units 1–10)</button>
+  </div>
+  <main class="container">
+    <!-- PANEL 1: AP PHYSICS C MECHANICS -->
+    <section class="course-panel active" id="panel-mech">
+      <div class="promo-strip"><strong>VIP Flagship Pass:</strong> Use code <strong>VIP50</strong> at checkout on Payhip for <strong>$50 off</strong> the $299 Ultimate Mechanics System ($249).</div>
+      <h2 class="section-title">Flagship Systems &amp; Complete Vaults — AP Physics C: Mechanics</h2>
+      <div class="grid-3">
+        <div class="card featured">
+          <div><div class="kicker">Tier 4 • Ultimate Video + PDF System</div><h3>Ultimate Mechanics System (Units 1–7)</h3>
+          <ul><li>Complete 7-Unit PDF Vault (28 FRQs / 420 pts)</li><li>2 Full-Length Mock Exams + Lab Playbook</li><li>All 7 Narrated 1080p60 HD Video Walkthroughs</li></ul></div>
+          <div><div class="price-row"><span class="price">$299</span><span class="strike">$349</span></div><a class="btn-buy gold" href="https://payhip.com" target="_blank">Get Ultimate System ($249 w/ VIP50) &rarr;</a></div>
+        </div>
+        <div class="card">
+          <div><div class="kicker">Tier 3 • Complete 7-Unit PDF Vault</div><h3>Core Mechanics PDF Vault (Units 1–7)</h3>
+          <ul><li>All 7 Full-Unit Calculus Mastery Guides</li><li>28 Timed 15-Min FRQs + Reader Rubrics</li><li>2-Page Tear-Out Master Formula Sheets</li></ul></div>
+          <div><div class="price-row"><span class="price">$99</span><span class="strike">$105</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Get Core 7-Unit Vault &rarr;</a></div>
+        </div>
+        <div class="card">
+          <div><div class="kicker">Tier 2 • Semester Bundles</div><h3>Semester 1 (Units 1–4) or Sem 2 (Units 5–7)</h3>
+          <ul><li>Sem 1: Kinematics, Forces, Work/Energy, Momentum</li><li>Sem 2: Torque/Rotation, Angular Momentum, SHM</li><li>Individual Unit Guides available for <strong>$15 each</strong></li></ul></div>
+          <div><div class="price-row"><span class="price">$49</span><span class="strike">$60</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Browse Mechanics Bundles &amp; Units &rarr;</a></div>
+        </div>
       </div>
-      <div class="hero-cta">
-        <div class="price-row">
-          <span class="price-tag">$69</span>
-          <span class="price-strike">$106</span>
+    </section>
+
+    <!-- PANEL 2: AP PHYSICS C E&M -->
+    <section class="course-panel" id="panel-em">
+      <div class="promo-strip"><strong>E&amp;M Launch Promo:</strong> Use code <strong>EMVAULT15</strong> for <strong>15% off</strong> any E&amp;M unit or bundle, or <strong>VIP50</strong> for <strong>$50 off</strong> the $299 Ultimate E&amp;M System.</div>
+      <h2 class="section-title">Flagship Systems &amp; Complete Vaults — AP Physics C: E&amp;M</h2>
+      <div class="grid-3">
+        <div class="card featured">
+          <div><div class="kicker">Tier 4 • Ultimate Video + PDF System</div><h3>Ultimate E&amp;M System (Units 8–14)</h3>
+          <ul><li>Complete 7-Unit E&amp;M PDF Vault (28 FRQs / 420 pts)</li><li>2 Full-Length Mock Exams + E&amp;M Lab Playbook</li><li>All 7 Narrated 1080p60 HD Video Walkthroughs</li></ul></div>
+          <div><div class="price-row"><span class="price">$299</span><span class="strike">$349</span></div><a class="btn-buy gold" href="https://payhip.com" target="_blank">Get Ultimate E&amp;M ($249 w/ VIP50) &rarr;</a></div>
         </div>
-        <span class="price-sub">Best value &bull; Save over individual units</span>
-        <a href="https://payhip.com/b/NPbAk" class="btn btn-orange payhip-buy-button">Get Complete 7-Unit Vault &rarr;</a>
+        <div class="card">
+          <div><div class="kicker">Tier 3 • Complete 7-Unit PDF Vault</div><h3>Core E&amp;M PDF Vault (Units 8–14)</h3>
+          <ul><li>Gauss, Potential, Capacitors, RC/RL/LC &amp; Maxwell</li><li>28 Timed 15-Min FRQs + Reader Rubrics</li><li>2-Page Tear-Out E&amp;M Formula Sheets</li></ul></div>
+          <div><div class="price-row"><span class="price">$99</span><span class="strike">$105</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Get Core E&amp;M Vault &rarr;</a></div>
+        </div>
+        <div class="card">
+          <div><div class="kicker">Tier 2 • Part 1 &amp; Part 2 Bundles</div><h3>Electrostatics (8–10) or Magnetism (11–14)</h3>
+          <ul><li>Part 1: Gauss's Law, Electric Potential, Dielectrics</li><li>Part 2: RC Circuits, Biot-Savart, Ampere, Faraday, LC</li><li>Individual Unit Guides available for <strong>$15 each</strong></li></ul></div>
+          <div><div class="price-row"><span class="price">$49</span><span class="strike">$60</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Browse E&amp;M Bundles &amp; Units &rarr;</a></div>
+        </div>
       </div>
     </section>
 
-    <!-- 2. SEMESTER BUNDLES -->
-    <h2 class="tier-label">Semester Bundles</h2>
-    <section class="semester-grid" aria-label="Semester Bundles">
-      <article class="product-card featured-card">
-        <div>
-          <span class="pill-badge pill-orange">SEMESTER 1 &bull; UNITS 1&ndash;4</span>
-          <h3>Semester 1 Complete Exam Vault</h3>
-          <div class="price-row">
-            <span class="price-tag">$59</span>
-            <span class="price-strike">$79</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Unit 1: Kinematics</li>
-            <li>Unit 2: Force &amp; Translational Dynamics</li>
-            <li>Unit 3: Work, Energy &amp; Power</li>
-            <li>Unit 4: Linear Momentum</li>
-          </ul>
+    <!-- PANEL 3: AP CALCULUS AB -->
+    <section class="course-panel" id="panel-calc-ab">
+      <div class="promo-strip"><strong>AP Calculus AB VIP Pass:</strong> Enter code <strong>VIP50</strong> at checkout for <strong>$50 off</strong> the $299 Ultimate AP Calculus AB System ($249).</div>
+      <h2 class="section-title">Flagship Systems &amp; Complete Vaults — AP Calculus AB (Units 1–8)</h2>
+      <div class="grid-3">
+        <div class="card featured">
+          <div><div class="kicker">Tier 4 • Ultimate Video + PDF System</div><h3>Ultimate AP Calculus AB System (Units 1–8)</h3>
+          <ul><li>Complete 8-Unit AB PDF Vault (32 FRQs / 480 pts)</li><li>2-Page Tear-Out Master Calculus Formula Sheets</li><li>8 Narrated 1080p60 HD Manim Video Walkthroughs</li></ul></div>
+          <div><div class="price-row"><span class="price">$299</span><span class="strike">$349</span></div><a class="btn-buy gold" href="https://payhip.com" target="_blank">Get Ultimate Calc AB ($249 w/ VIP50) &rarr;</a></div>
         </div>
-        <a href="https://payhip.com/b/2djmT" class="btn btn-orange payhip-buy-button">Get Semester 1 Bundle &rarr;</a>
-      </article>
-
-      <article class="product-card featured-card">
-        <div>
-          <span class="pill-badge pill-orange">SEMESTER 2 &bull; UNITS 5&ndash;7</span>
-          <h3>Semester 2 Complete Exam Vault</h3>
-          <div class="price-row">
-            <span class="price-tag">$19</span>
-            <span class="price-strike">$27</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Unit 5: Torque &amp; Rotational Dynamics</li>
-            <li>Unit 6: Energy &amp; Momentum of Rotating Systems</li>
-            <li>Unit 7: Oscillations</li>
-            <li>Spring AP Exam FRQ Prep</li>
-          </ul>
+        <div class="card">
+          <div><div class="kicker">Tier 3 • Complete 8-Unit PDF Vault</div><h3>Core AP Calculus AB Vault (Units 1–8)</h3>
+          <ul><li>Limits, Derivatives, Related Rates, MVT, FTC &amp; Volumes</li><li>32 Timed 15-Min FRQs + Official-Style Rubrics</li><li>Setup Decision Matrices &amp; 10-Phrase Decoders</li></ul></div>
+          <div><div class="price-row"><span class="price">$99</span><span class="strike">$120</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Get Core Calc AB Vault &rarr;</a></div>
         </div>
-        <a href="https://payhip.com/b/y63TW" class="btn btn-orange payhip-buy-button">Get Semester 2 Bundle &rarr;</a>
-      </article>
+        <div class="card">
+          <div><div class="kicker">Tier 2 • Semester Bundles &amp; Units</div><h3>Sem 1 Diff (1–5) or Sem 2 Int (6–8)</h3>
+          <ul><li>Sem 1: Limits, Chain/Implicit, Related Rates &amp; Extrema</li><li>Sem 2: FTC Accumulation, Separation ODEs &amp; Washers</li><li>Individual Units 1–8 available for <strong>$15 each</strong></li></ul></div>
+          <div><div class="price-row"><span class="price">$49</span><span class="strike">$75</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Browse Calc AB Bundles &amp; Units &rarr;</a></div>
+        </div>
+      </div>
     </section>
 
-    <!-- 3. INDIVIDUAL UNITS 1-7 -->
-    <h2 class="tier-label">Individual Unit Vaults</h2>
-    <section class="units-grid" aria-label="Individual Units">
-      <!-- Unit 1 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 1 &bull; MASTERY VAULT</span>
-          <h4>Kinematics</h4>
-          <div class="price-row">
-            <span class="price-tag">$49</span>
-            <span class="price-strike">$79</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Calculus derivations of x(t), v(t), a(t)</li>
-            <li>Variable acceleration &amp; integration traps</li>
-            <li>Worked AP FRQ + scoring rubric</li>
-          </ul>
+    <!-- PANEL 4: AP CALCULUS BC -->
+    <section class="course-panel" id="panel-calc-bc">
+      <div class="promo-strip"><strong>AP Calculus BC Launch Promo:</strong> Use code <strong>BCVAULT15</strong> for <strong>15% off</strong> any BC vault or bundle, or <strong>VIP50</strong> for <strong>$50 off</strong> the $299 Ultimate BC System.</div>
+      <h2 class="section-title">Flagship Systems &amp; Complete Vaults — AP Calculus BC (Units 1–10)</h2>
+      <div class="grid-3">
+        <div class="card featured">
+          <div><div class="kicker">Tier 4 • Ultimate Video + PDF System</div><h3>Ultimate AP Calculus BC System (Units 1–10)</h3>
+          <ul><li>Complete 10-Unit AB + BC Vault (40 FRQs / 600 pts)</li><li>Integration by Parts, Polar Area, Taylor &amp; Lagrange</li><li>All 10 Narrated 1080p60 HD Manim Walkthroughs</li></ul></div>
+          <div><div class="price-row"><span class="price">$299</span><span class="strike">$349</span></div><a class="btn-buy gold" href="https://payhip.com" target="_blank">Get Ultimate Calc BC ($249 w/ VIP50) &rarr;</a></div>
         </div>
-        <a href="https://payhip.com/b/oNaA3" class="btn btn-dark payhip-buy-button">Get Unit 1 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 2 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 2 &bull; MASTERY VAULT</span>
-          <h4>Force &amp; Translational Dynamics</h4>
-          <div class="price-row">
-            <span class="price-tag">$9</span>
-            <span class="price-strike">$15</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Free-body diagrams &amp; coupled systems</li>
-            <li>Linear (-bv) &amp; quadratic (-cv&sup2;) drag calculus</li>
-            <li>Circular motion &amp; friction setups</li>
-          </ul>
+        <div class="card">
+          <div><div class="kicker">Tier 3 • Complete 10-Unit PDF Vault</div><h3>Core AP Calculus BC Vault (Units 1–10)</h3>
+          <ul><li>All 10 Full-Unit Mastery Guides (AB + BC Topics)</li><li>40 Timed 15-Min FRQs + Official-Style Rubrics</li><li>2-Page Master AB &amp; BC Formula Reference Sheets</li></ul></div>
+          <div><div class="price-row"><span class="price">$99</span><span class="strike">$150</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Get Core Calc BC Vault &rarr;</a></div>
         </div>
-        <a href="https://payhip.com/b/JSr2n" class="btn btn-dark payhip-buy-button">Get Unit 2 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 3 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 3 &bull; MASTERY VAULT</span>
-          <h4>Work, Energy &amp; Power</h4>
-          <div class="price-row">
-            <span class="price-tag">$12</span>
-            <span class="price-strike">$19</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Work-energy theorem integrals</li>
-            <li>Fx = -dU/dx &amp; potential energy stability</li>
-            <li>Worked AP FRQ + scoring rubric</li>
-          </ul>
+        <div class="card">
+          <div><div class="kicker">Tier 2 • BC-Exclusive Topic Bundle</div><h3>BC-Exclusive Topics Bundle (Units 6–10)</h3>
+          <ul><li>IBP, Partial Fractions, Improper Integrals, Euler/Logistic</li><li>Parametric, 2D Vector Motion, Polar Area &amp; Series</li><li>Individual Units 1–10 available for <strong>$15 each</strong></li></ul></div>
+          <div><div class="price-row"><span class="price">$49</span><span class="strike">$75</span></div><a class="btn-buy" href="https://payhip.com" target="_blank">Browse Calc BC Bundles &amp; Units &rarr;</a></div>
         </div>
-        <a href="https://payhip.com/b/tL63x" class="btn btn-dark payhip-buy-button">Get Unit 3 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 4 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 4 &bull; MASTERY VAULT</span>
-          <h4>Linear Momentum</h4>
-          <div class="price-row">
-            <span class="price-tag">$9</span>
-            <span class="price-strike">$15</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Center of mass integrals &amp; impulse</li>
-            <li>Elastic &amp; inelastic collision setups</li>
-            <li>Variable-mass system derivations</li>
-          </ul>
-        </div>
-        <a href="https://payhip.com/b/ekC92" class="btn btn-dark payhip-buy-button">Get Unit 4 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 5 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 5 &bull; MASTERY VAULT</span>
-          <h4>Torque &amp; Rotational Dynamics</h4>
-          <div class="price-row">
-            <span class="price-tag">$9</span>
-            <span class="price-strike">$15</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Moment of inertia integrals &amp; parallel-axis</li>
-            <li>Rotational kinematics &amp; net torque</li>
-            <li>Rigid-body equilibrium proofs</li>
-          </ul>
-        </div>
-        <a href="https://payhip.com/b/PtTAi" class="btn btn-dark payhip-buy-button">Get Unit 5 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 6 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 6 &bull; MASTERY VAULT</span>
-          <h4>Energy &amp; Momentum of Rotating Systems</h4>
-          <div class="price-row">
-            <span class="price-tag">$10</span>
-            <span class="price-strike">$15</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>Rolling without slipping conditions</li>
-            <li>Rotational kinetic energy conservation</li>
-            <li>Angular impulse &amp; L conservation</li>
-          </ul>
-        </div>
-        <a href="https://payhip.com/b/bdhoM" class="btn btn-dark payhip-buy-button">Get Unit 6 Guide &rarr;</a>
-      </article>
-
-      <!-- Unit 7 -->
-      <article class="product-card">
-        <div>
-          <span class="pill-badge pill-blue">UNIT 7 &bull; MASTERY VAULT</span>
-          <h4>Oscillations</h4>
-          <div class="price-row">
-            <span class="price-tag">$9</span>
-            <span class="price-strike">$15</span>
-          </div>
-          <ul class="feature-list single-col">
-            <li>SHM second-order differential equations</li>
-            <li>Springs, simple &amp; physical pendulums</li>
-            <li>Energy &amp; phase angle in oscillating systems</li>
-          </ul>
-        </div>
-        <a href="https://payhip.com/b/Vwkgq" class="btn btn-dark payhip-buy-button">Get Unit 7 Guide &rarr;</a>
-      </article>
+      </div>
     </section>
   </main>
 
-  <!-- Uncomment below if using Payhip's on-page modal checkout -->
-  <!-- <script type="text/javascript" src="https://payhip.com"></script> -->
+  <footer>&copy; 2026 Promise Media and Education, LLC &bull; Science Behind Things &bull; AP Physics C &amp; AP Calculus Mastery Vaults</footer>
+
+  <script>
+    function switchCourse(id) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.course-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + id).classList.add('active');
+      document.getElementById('panel-' + id).classList.add('active');
+    }
+  </script>
 </body>
 </html>

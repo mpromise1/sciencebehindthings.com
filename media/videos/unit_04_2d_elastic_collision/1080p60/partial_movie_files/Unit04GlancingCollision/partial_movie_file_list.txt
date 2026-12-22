@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/2845434555_3943482232_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_1375192203_1433312921.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_2137387130_3318550064.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_1602470247_453131249.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_2756971045_1742376947.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_4124653421_4115691653.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_1999671892_623635074.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_1055347767_1356257263.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_04_2d_elastic_collision/1080p60/partial_movie_files/Unit04GlancingCollision/3789763226_4039060768_1941533657.mp4'

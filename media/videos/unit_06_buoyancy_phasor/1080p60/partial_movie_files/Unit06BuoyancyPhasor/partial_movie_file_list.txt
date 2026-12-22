@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/2845434555_3465539484_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_590389764_373930645.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_2541776026_1336497693.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_1153274863_3374747636.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_3452226815_1453535991.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_153294821_760405093.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_06_buoyancy_phasor/1080p60/partial_movie_files/Unit06BuoyancyPhasor/3789763226_3873173991_1804186943.mp4'

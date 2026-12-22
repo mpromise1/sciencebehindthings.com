@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit04RelatedRatesCone/1003894338_353118468_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit04RelatedRatesCone/1312478325_3854502297_1285576725.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit04RelatedRatesCone/1312478325_1980746394_1091274696.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/calc_animations/1080p60/partial_movie_files/Unit04RelatedRatesCone/1312478325_170846798_4263482343.mp4'

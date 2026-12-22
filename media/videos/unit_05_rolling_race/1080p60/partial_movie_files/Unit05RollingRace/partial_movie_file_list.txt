@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/2845434555_3250960416_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_3157389436_2423247991.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_2735634471_3430713716.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_1080412660_3810493900.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_324285674_1647314455.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_1037215779_3101266846.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_1128080428_4103283620.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/unit_05_rolling_race/1080p60/partial_movie_files/Unit05RollingRace/3789763226_3873173991_292765071.mp4'

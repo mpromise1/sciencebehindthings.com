@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1003894338_2656099678_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1312478325_1268547542_2245199179.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1312478325_23530139_1655280706.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1312478325_3458144331_3960283474.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1312478325_3145540177_2009348944.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit12AmpereCylinder/1312478325_170846798_2092778557.mp4'

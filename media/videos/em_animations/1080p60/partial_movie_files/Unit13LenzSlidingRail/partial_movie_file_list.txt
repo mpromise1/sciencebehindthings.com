@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit13LenzSlidingRail/1003894338_2121575228_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit13LenzSlidingRail/1312478325_3480406672_3606045752.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit13LenzSlidingRail/1312478325_2634445200_3846444499.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit13LenzSlidingRail/1312478325_170846798_3827339480.mp4'

@@ -1,0 +1,11 @@
+from manim import *
+
+NAVY_BG = "#0F172A"
+SLATE_CARD = "#1E293B"
+GOLD_ACCENT = "#F59E0B"
+BLUE_ACCENT = "#38BDF8"
+RED_FORCE = "#EF4444"
+GREEN_ENERGY = "#10B981"
+TEXT_WHITE = "#F8FAFC"
+
+config.background_color = NAVY_BG

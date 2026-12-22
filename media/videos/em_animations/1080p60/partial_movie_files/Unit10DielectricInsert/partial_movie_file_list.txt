@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit10DielectricInsert/1003894338_3049855750_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit10DielectricInsert/1312478325_3251207834_31909381.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit10DielectricInsert/1312478325_1126295412_139567367.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit10DielectricInsert/1312478325_20581606_327628768.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit10DielectricInsert/1312478325_170846798_705879928.mp4'

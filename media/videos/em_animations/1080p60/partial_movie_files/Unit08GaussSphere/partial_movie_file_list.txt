@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit08GaussSphere/1003894338_2843771966_223132457.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit08GaussSphere/1312478325_3749826579_1923442053.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit08GaussSphere/1312478325_4020467349_256354478.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit08GaussSphere/1312478325_1124299095_222792286.mp4'
+file 'file:/Users/mpromise/Documents/sciencebehindthings_v1/media/videos/em_animations/1080p60/partial_movie_files/Unit08GaussSphere/1312478325_170846798_1486227707.mp4'
