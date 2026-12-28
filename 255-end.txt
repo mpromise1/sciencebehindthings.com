@@ -1,0 +1,81 @@
+        vt_line = DashedLine(
+            axes.c2p(0, v_T_val),
+            axes.c2p(7.5, v_T_val),
+            color=GOLD_ACCENT,
+            stroke_width=2.5,
+        )
+        vt_lbl = MathTex(r"v_T = \frac{mg}{b}", font_size=19, color=GOLD_ACCENT).next_to(vt_line, UP, buff=0.06).shift(RIGHT * 0.8)
+
+        self.play(Write(g_title), Create(axes), FadeIn(ax_labels), Create(vt_line), FadeIn(vt_lbl), run_time=1.5)
+
+        # Write Separation of Variables steps in Right Card
+        t3_title = Text(
+            "3. Separate Variables for v(t)",
+            font="Arial",
+            weight=BOLD,
+            font_size=17,
+            color=GREEN_POS,
+        ).next_to(t2_box, DOWN, aligned_edge=LEFT, buff=0.32)
+
+        t3_sep = MathTex(
+            r"\frac{dv}{dt} = -\frac{b}{m}(v - v_T) \;\Rightarrow\; \int_0^v \frac{dv}{v - v_T} = \int_0^t -\frac{b}{m}\,dt",
+            font_size=20,
+            color=TEXT_WHITE,
+        ).next_to(t3_title, DOWN, aligned_edge=LEFT, buff=0.14)
+        t3_ln = MathTex(
+            r"\ln!\left(\frac{v_T - v}{v_T}\right) = -\frac{b}{m}t",
+            font_size=22,
+            color=TEXT_WHITE,
+        ).next_to(t3_sep, DOWN, aligned_edge=LEFT, buff=0.16)
+        t3_final = MathTex(
+            r"v(t) = v_T!\left(1 - e^{-t/\tau}\right),\quad \tau = \frac{m}{b}",
+            font_size=23,
+            color=GREEN_POS,
+        ).next_to(t3_ln, DOWN, aligned_edge=LEFT, buff=0.18)
+        t3_box = SurroundingRectangle(t3_final, color=GREEN_POS, buff=0.07, corner_radius=0.05)
+        sec3_budget = max(15.0, T4 - T3)
+        self.play(Write(t3_title), Write(t3_sep), run_time=2.5)
+        self.wait(sec3_budget * 0.25)
+        self.play(Write(t3_ln), run_time=1.8)
+        self.wait(sec3_budget * 0.20)
+# Draw asymptotic v(t) curve simultaneously with final exponential equation
+        v_curve = axes.plot(v_drag, x_range=[0, 7.2], color=GREEN_POS, stroke_width=3.5)
+        tau_dot = Dot(axes.c2p(tau_val, v_drag(tau_val)), color=BLUE_ACCENT, radius=0.07)
+        tau_lbl = MathTex(r"t=\tau:;0.63,v_T", font_size=16, color=BLUE_ACCENT).next_to(tau_dot, RIGHT + DOWN * 0.2, buff=0.08)
+        self.play(
+        Write(t3_final),
+        Create(t3_box),
+        Create(v_curve),
+        run_time=2.5,
+        )
+        self.play(FadeIn(tau_dot, tau_lbl), run_time=0.8)
+        used_sec3 = 0.8 + 1.5 + 2.5 + (sec3_budget * 0.25) + 1.8 + (sec3_budget * 0.20) + 2.5 + 0.8
+        self.wait(max(1.0, (T4 - T3) - used_sec3))
+# ====================================================================
+# [T4 - END] SECTION 4: BOUNDARY CHECK & EXAM ROUTINE
+# ====================================================================
+        left_all = VGroup(fbd_card, g_title, axes, ax_labels, vt_line, vt_lbl, v_curve, tau_dot, tau_lbl)
+        right_all = VGroup(math_card, m_title, n2_eq1, t2_title, t2_eq1, t2_box, t3_title, t3_sep, t3_ln, t3_final, t3_box)
+        self.play(
+        left_all.animate.scale(0.84).shift(UP * 0.45),
+        right_all.animate.scale(0.84).shift(UP * 0.45),
+        run_time=1.2,
+        )
+        recap_card = RoundedRectangle(
+        corner_radius=0.10,
+        width=12.95,
+        height=0.95,
+        fill_color=SLATE_CARD,
+        fill_opacity=0.95,
+        stroke_color=GOLD_ACCENT,
+        stroke_width=2.0,
+        ).to_edge(DOWN, buff=0.22)
+        recap_text = MathTex(
+        r"\textbf{BOUNDARY CHECK:}\quad t = 0 \Rightarrow v(0) = 0\text{ (Starts at rest)}\qquad|\qquad t \to \infty \Rightarrow v(\infty) = v_T = \frac{mg}{b}",
+        font_size=21,
+        color=TEXT_WHITE,
+        ).move_to(recap_card.get_center())
+        self.play(FadeIn(recap_card), Write(recap_text), run_time=2.5)
+# Hold cleanly until exact end of GarageBand audio
+        used_sec4 = 1.2 + 2.5
+        self.wait(max(1.0, (TOTAL_AUDIO_DURATION - T4) - used_sec4))

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discrete Mathematics | Science Behind Things</title>
+  <meta name="description" content="Master Discrete Mathematics with clear, first-principles study guides, worked proofs, logic truth tables, combinatorics, and graph theory modules." />
+  <link rel="canonical" href="https://sciencebehindthings.com/discrete-math/" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Discrete Mathematics | Science Behind Things" />
+  <meta property="og:description" content="First-principles Discrete Math mastery: Logic, Proof Techniques, Set Theory, Combinatorics, and Graph Theory." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sciencebehindthings.com/discrete-math/" />
+
+  <!-- Deferred MathJax for crisp equations -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://jsdelivr.net"></script>
+
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-card: #131a2a;
+      --bg-card-hover: #182236;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #1e293b;
+      --badge-bg: rgba(56, 189, 248, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text-main); }
+    nav { display: flex; gap: 1.5rem; font-size: 0.95rem; }
+    nav a { color: var(--text-muted); }
+    nav a:hover, nav a.active { color: var(--accent); text-decoration: none; }
+
+    /* Layout */
+    .container { max-width: 1080px; margin: 0 auto; padding: 3rem 1.5rem; }
+
+    /* Hero */
+    .hero { text-align: center; max-width: 760px; margin: 0 auto 4rem; }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
+    .hero p { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 1.75rem; }
+    .equation-preview {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.9rem 1.25rem;
+      border-radius: 8px;
+      display: inline-block;
+      font-size: 1.05rem;
+    }
+
+    /* Section Headings */
+    h2 { font-size: 1.75rem; margin-bottom: 0.5rem; text-align: center; }
+    .section-sub { color: var(--text-muted); text-align: center; margin-bottom: 2.5rem; }
+
+    /* Grid Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4.5rem;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { background: var(--bg-card-hover); border-color: #334155; }
+    .card.featured { border-color: var(--accent); position: relative; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+    .price { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    .price span { font-size: 0.9rem; font-weight: 400; color: var(--text-muted); }
+
+    ul.features { list-style: none; margin-bottom: 1.75rem; font-size: 0.92rem; color: var(--text-muted); }
+    ul.features li { margin-bottom: 0.5rem; padding-left: 1.25rem; position: relative; }
+    ul.features li::before { content: "✓"; color: var(--accent); position: absolute; left: 0; font-weight: bold; }
+
+    /* Buttons */
+    .btn {
+      display: block;
+      text-align: center;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #0b0f19; }
+    .btn-primary:hover { background: var(--accent-hover); text-decoration: none; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text-main); }
+    .btn-outline:hover { border-color: var(--accent); text-decoration: none; }
+
+    /* FAQ Accordion */
+    .faq-list { max-width: 760px; margin: 0 auto 4rem; }
+    details {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    summary { font-weight: 600; cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details p { color: var(--text-muted); margin-top: 0.75rem; font-size: 0.95rem; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="/" class="brand">Science Behind Things</a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/courses.html">Courses</a>
+      <a href="/discrete-math/" class="active">Discrete Math</a>
+      <a href="/videos.html">Videos</a>
+      <a href="/articles.html">Articles</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <span class="badge">Computer Science &amp; Pure Math Foundations</span>
+      <h1>Discrete Mathematics</h1>
+      <p>Bridge the gap between high school algebra and rigorous computer science. Master formal logic, proof writing, combinatorics, and graph theory from first principles.</p>
+      <div class="equation-preview">
+        $$\sum_{k=0}^{n} \binom{n}{k} = 2^n \quad \Longleftrightarrow \quad |P(S)| = 2^{|S|}$$
+      </div>
+    </section>
+
+    <!-- Curriculum Units -->
+    <h2>Core Modules</h2>
+    <p class="section-sub">Structured step-by-step derivations and problem vaults</p>
+    <section class="grid-3">
+      <article class="card">
+        <div>
+          <h3>01. Propositional &amp; Predicate Logic</h3>
+          <p>Truth tables, logical equivalences, quantifiers ($\forall, \exists$), and translating English statements into formal notation.</p>
+        </div>
+        <a href="/discrete-math/logic-truth-tables.html">Explore Sample Derivation &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>02. Proof Techniques &amp; Induction</h3>
+          <p>Direct proofs, contrapositive, proof by contradiction, and step-by-step mathematical induction templates.</p>
+        </div>
+        <a href="#pricing">Included in Core Bundle &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>03. Combinatorics &amp; Graph Theory</h3>
+          <p>Permutations, combinations, pigeonhole principle, recurrence relations, trees, and shortest-path algorithms.</p>
+        </div>
+        <a href="#pricing">Included in Core Bundle &rarr;</a>
+      </article>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <h2 id="pricing">Study Vault &amp; Bundles</h2>
+    <p class="section-sub">Choose a single topic module or unlock the full Discrete Math curriculum</p>
+    <section class="grid-3">
+      <div class="card">
+        <div>
+          <h3>Single Unit Vault</h3>
+          <p>Targeted mastery for an upcoming midterm or specific unit.</p>
+          <div class="price">$15 <span>/ unit</span></div>
+          <ul class="features">
+            <li>Printable PDF formula &amp; proof sheet</li>
+            <li>25+ step-by-step worked problems</li>
+            <li>Common exam trap breakdowns</li>
+          </ul>
+        </div>
+        <!-- Replace # with your Payhip / Stripe checkout URL -->
+        <a href="#" class="btn btn-outline">Select Single Unit</a>
+      </div>
+
+      <div class="card featured">
+        <div>
+          <span class="badge">Most Popular</span>
+          <h3>Core Mastery Bundle</h3>
+          <p>Complete coverage for a full semester of college or honors Discrete Math.</p>
+          <div class="price">$49 <span>one-time</span></div>
+          <ul class="features">
+            <li>All 6 core Discrete Math units</li>
+            <li>Proof-writing templates &amp; checklists</li>
+            <li>150+ fully worked practice solutions</li>
+            <li>Lifetime updates included</li>
+          </ul>
+        </div>
+        <a href="#" class="btn btn-primary">Get Core Bundle</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Flagship + 1-on-1 Review</h3>
+          <p>Everything in Core Mastery plus personalized proof feedback.</p>
+          <div class="price">$129 <span>one-time</span></div>
+          <ul class="features">
+            <li>Full Core Mastery Bundle</li>
+            <li>2x 45-minute live tutoring sessions</li>
+            <li>Custom graded proof &amp; exam review</li>
+          </ul>
+        </div>
+        <a href="#" class="btn btn-outline">Enroll in Flagship</a>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+         <!-- FAQ Section -->
+    <h2>Frequently Asked Questions</h2>
+    <p class="section-sub">Everything you need to know before getting started</p>
+    <section class="faq-list">
+      <details>
+        <summary>What prerequisites do I need for Discrete Mathematics?</summary>
+        <p>Strong Algebra 2 skills are sufficient. Unlike AP Physics C or Calculus II, Discrete Math does not require prior calculus—making it ideal for high school juniors/seniors and incoming computer science majors.</p>
+      </details>
+
+      <details>
+        <summary>Is this aligned with college Computer Science courses?</summary>
+        <p>Yes. The curriculum follows the standard ACM/IEEE Discrete Structures syllabus used in undergraduate CS programs (Rosen and Epp textbooks).</p>
+      </details>
+
+      <details>
+        <summary>How are the materials delivered?</summary>
+        <p>Immediately after checkout, you receive instant digital access to downloadable high-resolution PDF study guides, problem vaults, and worked solution keys.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Promise Media and Education, LLC &bull; Science Behind Things &bull; <a href="mailto:support@sciencebehindthings.com">support@sciencebehindthings.com</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,1102 @@
+-------------------------------------
+Translated Report (Full Report Below)
+-------------------------------------
+Process:             Code [71969]
+Path:                /Applications/Visual Studio Code.app/Contents/MacOS/Code
+Identifier:          com.microsoft.VSCode
+Version:             1.151.1 (1.151.1)
+Code Type:           ARM-64 (Native)
+Role:                Background
+Parent Process:      launchd [1]
+Coalition:           com.microsoft.VSCode [50558]
+User ID:             501
+
+Date/Time:           2026-12-25 19:28:14.9105 -0600
+Launch Time:         2026-12-25 19:28:03.6440 -0600
+Hardware Model:      Mac17,5
+OS Version:          macOS 26.7.3 (25G342)
+Release Type:        User
+
+Crash Reporter Key:  8B1A14DA-A992-B569-3CD1-1AADD71002A5
+Incident Identifier: 295C6CF6-64B9-449E-923A-5A8D1573B8B3
+
+Sleep/Wake UUID:       238BBA54-6E0B-491C-AFC8-AF1137DA53FB
+
+Time Awake Since Boot: 280000 seconds
+Time Since Wake:       1783 seconds
+
+System Integrity Protection: enabled
+
+Triggered by Thread: 0  CrBrowserMain, Dispatch Queue: com.apple.main-thread
+
+Exception Type:    EXC_BREAKPOINT (SIGTRAP)
+Exception Codes:   0x0000000000000001, 0x00000001222a5f4c
+
+Termination Reason:  Namespace SIGNAL, Code 5, Trace/BPT trap: 5
+Terminating Process: exc handler [71969]
+
+
+Thread 0 Crashed:: CrBrowserMain Dispatch queue: com.apple.main-thread
+0   Electron Framework            	       0x1222a5f4c ares_dns_rr_get_ttl + 2781552
+1   Electron Framework            	       0x11e140280 cppgc::internal::PersistentRegionBase::Iterate(cppgc::internal::RootVisitor&) + 247944
+2   Electron Framework            	       0x1222a6004 ares_dns_rr_get_ttl + 2781736
+3   Electron Framework            	       0x11e54cd08 node::EmbedderSnapshotData::CanUseCustomSnapshotPerIsolate() + 14840
+4   Electron Framework            	       0x1212e32ac _v8_internal_Node_Print(void*) + 6007600
+5   Electron Framework            	       0x1212e20cc _v8_internal_Node_Print(void*) + 6003024
+6   Electron Framework            	       0x1212e32c0 _v8_internal_Node_Print(void*) + 6007620
+7   Electron Framework            	       0x1212e1728 _v8_internal_Node_Print(void*) + 6000556
+8   Electron Framework            	       0x1212e76ac _v8_internal_Node_Print(void*) + 6025008
+9   Electron Framework            	       0x1212e7b80 _v8_internal_Node_Print(void*) + 6026244
+10  Electron Framework            	       0x121151ea0 _v8_internal_Node_Print(void*) + 4364068
+11  Electron Framework            	       0x11ebe3c38 node::crypto::SecureContext::GetConstructorTemplate(node::Environment*) + 150900
+12  Electron Framework            	       0x11ebe3a44 node::crypto::SecureContext::GetConstructorTemplate(node::Environment*) + 150400
+13  Electron Framework            	       0x1211a2018 _v8_internal_Node_Print(void*) + 4692124
+14  Electron Framework            	       0x11d020748 v8::MicrotasksScope::MicrotasksScope(v8::Local<v8::Context>, v8::MicrotasksScope::Type) + 46324
+15  Electron Framework            	       0x11f33d838 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 467668
+16  Electron Framework            	       0x11cf7cd6c v8::api_internal::GetFunctionTemplateData(v8::Isolate*, v8::Local<v8::Data>) + 25596
+17  Electron Framework            	       0x11f33d474 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466704
+18  CoreFoundation                	       0x18d181fb0 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__ + 28
+19  CoreFoundation                	       0x18d181f44 __CFRunLoopDoSource0 + 172
+20  CoreFoundation                	       0x18d181cb0 __CFRunLoopDoSources0 + 232
+21  CoreFoundation                	       0x18d1808d4 __CFRunLoopRun + 820
+22  CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+23  HIToolbox                     	       0x199f7d560 RunCurrentEventLoopInMode + 320
+24  HIToolbox                     	       0x199f808bc ReceiveNextEventCommon + 488
+25  HIToolbox                     	       0x19a10a14c _BlockUntilNextEventMatchingListInMode + 48
+26  AppKit                        	       0x191c6b3d0 _DPSBlockUntilNextEventMatchingListInMode + 228
+27  AppKit                        	       0x1915bf084 _DPSNextEvent + 576
+28  AppKit                        	       0x19215496c -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 688
+29  AppKit                        	       0x192154678 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 72
+30  AppKit                        	       0x1915b213c -[NSApplication run] + 368
+31  Electron Framework            	       0x11eecc4f0 node::modules::BindingData::Deserialize(v8::Local<v8::Context>, v8::Local<v8::Object>, int, node::InternalFieldInfoBase*) + 111740
+32  Electron Framework            	       0x11f33d314 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466352
+33  Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+34  Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+35  Electron Framework            	       0x11ebe4940 node::crypto::SecureContext::GetConstructorTemplate(node::Environment*) + 154236
+36  Electron Framework            	       0x11ebe42d4 node::crypto::SecureContext::GetConstructorTemplate(node::Environment*) + 152592
+37  Electron Framework            	       0x11e971e94 uv_guess_handle + 8676
+38  Electron Framework            	       0x11ea8f9f4 node::loader::ModuleWrap::CompileSourceTextModule(node::Realm*, v8::Local<v8::String>, v8::Local<v8::String>, int, int, v8::Local<v8::PrimitiveArray>, std::__Cr::optional<v8::ScriptCompiler::CachedData*>, bool*) + 1732
+39  Electron Framework            	       0x11e91c82c ElectronMain + 388
+40  dyld                          	       0x18ccf94e4 start + 6992
+
+Thread 1::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 2::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 3::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 4:: com.apple.NSEventThread
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   CoreFoundation                	       0x18d182158 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18d180a44 __CFRunLoopRun + 1188
+6   CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+7   AppKit                        	       0x1916e0cac _NSEventThread + 184
+8   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+9   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 5:: PerfettoTrace
+0   libsystem_kernel.dylib        	       0x18d08cba8 kevent64 + 8
+1   Electron Framework            	       0x11d1cc0a0 v8::Function::GetName() const + 181048
+2   Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+3   Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+4   Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+5   Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+6   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+7   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 6:: ThreadPoolServiceThread
+0   libsystem_kernel.dylib        	       0x18d08cba8 kevent64 + 8
+1   Electron Framework            	       0x11d1cc0a0 v8::Function::GetName() const + 181048
+2   Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+3   Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+4   Electron Framework            	       0x11f339d24 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 452544
+5   Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+6   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+7   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 7:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 8:: ThreadPoolBackgroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf8c0 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228372
+7   Electron Framework            	       0x11dbcf7a8 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228092
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 9:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 10:: Chrome_IOThread
+0   libsystem_kernel.dylib        	       0x18d08cba8 kevent64 + 8
+1   Electron Framework            	       0x11d1cc0a0 v8::Function::GetName() const + 181048
+2   Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+3   Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+4   Electron Framework            	       0x11f2fe6dc v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 209272
+5   Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+6   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+7   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+8   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 11:: MemoryInfra
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11d207228 v8::FunctionTemplate::NewWithCFunctionOverloads(v8::Isolate*, void (*)(v8::FunctionCallbackInfo<v8::Value> const&), v8::Local<v8::Value>, v8::Local<v8::Signature>, int, v8::ConstructorBehavior, v8::SideEffectType, std::__Cr::span<v8::CFunction const, 18446744073709551615ul> const&) + 17588
+5   Electron Framework            	       0x11f336018 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 436916
+6   Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+7   Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+8   Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+9   Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+10  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+11  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+12  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 12:: DelayedTaskSchedulerWorker
+0   libsystem_kernel.dylib        	       0x18d086fc4 kevent + 8
+1   Electron Framework            	       0x11daf8ddc uv__io_poll + 288
+2   Electron Framework            	       0x11daf8664 uv_run + 184
+3   Electron Framework            	       0x11eabbe4c node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start()::'lambda'(void*)::__invoke(void*) + 244
+4   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+5   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 13:: V8Worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11de16328 node::http2::Http2Stream::Provider::~Provider() + 41948
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 14:: V8Worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11de16328 node::http2::Http2Stream::Provider::~Provider() + 41948
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 15:: V8Worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11de16328 node::http2::Http2Stream::Provider::~Provider() + 41948
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 16:: SignalInspector
+0   libsystem_kernel.dylib        	       0x18d080bb0 semaphore_wait_trap + 8
+1   Electron Framework            	       0x11cdce07c 0x11cdc8000 + 24700
+2   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+3   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 17::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 18::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 19::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   dyld                          	       0x18cd3903c dyld3::MachOFile::trieWalk(Diagnostics&, unsigned char const*, unsigned char const*, char const*) + 124
+1   dyld                          	       0x18cd24260 dyld4::Loader::hasExportedSymbol(Diagnostics&, dyld4::RuntimeState&, char const*, dyld4::Loader::ExportedSymbolMode, dyld4::Loader::ResolverMode, dyld4::Loader::ResolvedSymbol*, dyld3::Array<dyld4::Loader const*>*) const + 380
+2   dyld                          	       0x18cce5d88 dyld4::APIs::dlsym(void*, char const*) + 1428
+3   Foundation                    	       0x18f3eea30 ___NSSoftLinkFileProvider_block_invoke + 52
+4   libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+5   libdispatch.dylib             	       0x18cf0b630 _dispatch_once_callout + 32
+6   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+7   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+8   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+9   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+10  SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+11  SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+12  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+13  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+14  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+15  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+16  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+17  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+18  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+19  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+20  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+21  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+22  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+23  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+24  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+25  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+26  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+27  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+28  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+29  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+30  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 20:: NetworkConfigWatcher
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   CoreFoundation                	       0x18d182158 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18d180a44 __CFRunLoopRun + 1188
+6   CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+7   Foundation                    	       0x18e9cdc54 -[NSRunLoop(NSRunLoop) runMode:beforeDate:] + 212
+8   Electron Framework            	       0x1222ed1dc ares_dns_rr_get_ttl + 3073024
+9   Electron Framework            	       0x11f33d314 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466352
+10  Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+11  Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+12  Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+13  Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+14  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+15  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+16  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 21:: CrShutdownDetector
+0   libsystem_kernel.dylib        	       0x18d08191c read + 8
+1   Electron Framework            	       0x11f8d0a00 v8::BackingStore::MaxByteLength() const + 76004
+2   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 22:: NetworkConfigWatcher
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   CoreFoundation                	       0x18d182158 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18d180a44 __CFRunLoopRun + 1188
+6   CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+7   Foundation                    	       0x18e9cdc54 -[NSRunLoop(NSRunLoop) runMode:beforeDate:] + 212
+8   Electron Framework            	       0x1222ed1dc ares_dns_rr_get_ttl + 3073024
+9   Electron Framework            	       0x11f33d314 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466352
+10  Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+11  Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+12  Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+13  Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+14  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+15  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+16  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 23:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 24:: ThreadPoolSingleThreadForegroundBlocking
+0   libsystem_kernel.dylib        	       0x18d081694 __open + 8
+1   libsystem_kernel.dylib        	       0x18d08c8f0 open + 64
+2   Electron Framework            	       0x11e907f28 uv__cloexec + 296396
+3   Electron Framework            	       0x11e907828 uv__cloexec + 294604
+4   Electron Framework            	       0x11e906564 uv__cloexec + 289800
+5   Electron Framework            	       0x11e905268 uv__cloexec + 284940
+6   Electron Framework            	       0x11ea3ab88 uv__threadpool_cleanup + 44212
+7   Electron Framework            	       0x11d2708d4 v8::ValueSerializer::WriteRawBytes(void const*, unsigned long) + 64572
+8   Electron Framework            	       0x11d270a9c v8::ValueSerializer::WriteRawBytes(void const*, unsigned long) + 65028
+9   Electron Framework            	       0x11dbd072c v8::Value::Int32Value(v8::Local<v8::Context>) const + 232064
+10  Electron Framework            	       0x11dbcf944 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228504
+11  Electron Framework            	       0x11dbcf7e4 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228152
+12  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+13  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+14  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 25:: CompositorTileWorker1
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11ee54290 uv_inet_pton + 54616
+3   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+4   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+5   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 26:
+0   libsystem_kernel.dylib        	       0x18d080bb0 semaphore_wait_trap + 8
+1   Electron Framework            	       0x11f1e5064 uv__tcp_close + 128376
+2   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+3   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 27:: NetworkNotificationThreadMac
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   CoreFoundation                	       0x18d182158 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18d180a44 __CFRunLoopRun + 1188
+6   CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+7   Foundation                    	       0x18e9cdc54 -[NSRunLoop(NSRunLoop) runMode:beforeDate:] + 212
+8   Electron Framework            	       0x1222ed1dc ares_dns_rr_get_ttl + 3073024
+9   Electron Framework            	       0x11f33d314 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466352
+10  Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+11  Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+12  Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+13  Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+14  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+15  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+16  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 28:: libuv-worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11f0549bc v8::Object::IsApiWrapper() const + 1884
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 29:: libuv-worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11f0549bc v8::Object::IsApiWrapper() const + 1884
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 30:: libuv-worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11f0549bc v8::Object::IsApiWrapper() const + 1884
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 31:: libuv-worker
+0   libsystem_kernel.dylib        	       0x18d08450c __psynch_cvwait + 8
+1   libsystem_pthread.dylib       	       0x18d0c5128 _pthread_cond_wait + 980
+2   Electron Framework            	       0x11f0549bc v8::Object::IsApiWrapper() const + 1884
+3   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+4   libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 32::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 33::  Dispatch queue: Background Recent Document Resolution (QOS: UNSPECIFIED)
+0   libsystem_kernel.dylib        	       0x18d082af8 __ulock_wait + 8
+1   libdispatch.dylib             	       0x18cf0a8cc _dlock_wait + 56
+2   libdispatch.dylib             	       0x18cf3e07c _dispatch_once_wait.cold.1 + 148
+3   libdispatch.dylib             	       0x18cf0a824 _dispatch_once_wait + 60
+4   Foundation                    	       0x18ea3c234 -[NSFileManager _URLForTrashingItemAtURL:create:error:] + 932
+5   Foundation                    	       0x18edb1440 _FileManagerImpl.url(for:in:appropriateFor:create:) + 308
+6   Foundation                    	       0x18eda7134 @objc _NSFileManagerBridge.url(for:in:appropriateFor:create:) + 164
+7   SharedFileList                	       0x1979471b8 -[NSURL(SFLAdditions) __sfl_isInTrash] + 76
+8   SharedFileList                	       0x197945c30 +[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:] + 172
+9   SharedFileList                	       0x19793ce14 __47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke + 144
+10  SharedFileList                	       0x19793ca00 -[SFLBookmark resolveWithOptions:relativeToURL:error:] + 128
+11  SharedFileList                	       0x19793c858 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:] + 88
+12  SharedFileList                	       0x19793c5f4 +[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:] + 100
+13  SharedFileList                	       0x19793c4c0 LSSharedFileListItemResolve + 152
+14  AppKit                        	       0x1917d5124 __85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke + 96
+15  Foundation                    	       0x18e9b225c __NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__ + 24
+16  Foundation                    	       0x18e9b212c -[NSBlockOperation main] + 88
+17  Foundation                    	       0x18e9b20cc __NSOPERATION_IS_INVOKING_MAIN__ + 16
+18  Foundation                    	       0x18e9b14d8 -[NSOperation start] + 640
+19  Foundation                    	       0x18e9b1250 __NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__ + 16
+20  Foundation                    	       0x18e9b1140 __NSOQSchedule_f + 164
+21  libdispatch.dylib             	       0x18cf17f04 _dispatch_block_async_invoke2 + 148
+22  libdispatch.dylib             	       0x18cf224b0 _dispatch_client_callout + 16
+23  libdispatch.dylib             	       0x18cf0d1c8 _dispatch_continuation_pop + 596
+24  libdispatch.dylib             	       0x18cf0c844 _dispatch_async_redirect_invoke + 580
+25  libdispatch.dylib             	       0x18cf1a980 _dispatch_root_queue_drain + 360
+26  libdispatch.dylib             	       0x18cf1b120 _dispatch_worker_thread2 + 184
+27  libsystem_pthread.dylib       	       0x18d0c0e84 _pthread_wqthread + 232
+28  libsystem_pthread.dylib       	       0x18d0bfc10 start_wqthread + 8
+
+Thread 34:
+
+Thread 35:
+
+Thread 36:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 37:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 38:: NetworkConfigWatcher
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   CoreFoundation                	       0x18d182158 __CFRunLoopServiceMachPort + 160
+5   CoreFoundation                	       0x18d180a44 __CFRunLoopRun + 1188
+6   CoreFoundation                	       0x18d253508 _CFRunLoopRunSpecificWithOptions + 532
+7   Foundation                    	       0x18e9cdc54 -[NSRunLoop(NSRunLoop) runMode:beforeDate:] + 212
+8   Electron Framework            	       0x1222ed1dc ares_dns_rr_get_ttl + 3073024
+9   Electron Framework            	       0x11f33d314 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 466352
+10  Electron Framework            	       0x11e19829c node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 78448
+11  Electron Framework            	       0x11e197bd8 node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding) + 76716
+12  Electron Framework            	       0x11f33b658 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 458996
+13  Electron Framework            	       0x11f33b7c8 v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const + 459364
+14  Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+15  libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+16  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 39:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 40:: ThreadPoolForegroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf818 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228204
+7   Electron Framework            	       0x11dbcf770 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228036
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 41:: ThreadPoolBackgroundWorker
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf8c0 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228372
+7   Electron Framework            	       0x11dbcf7a8 v8::Value::Int32Value(v8::Local<v8::Context>) const + 228092
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 42:: ThreadPoolSingleThreadSharedForeground
+0   libsystem_kernel.dylib        	       0x18d080c34 mach_msg2_trap + 8
+1   libsystem_kernel.dylib        	       0x18d0935a4 mach_msg2_internal + 76
+2   libsystem_kernel.dylib        	       0x18d0899c0 mach_msg_overwrite + 480
+3   libsystem_kernel.dylib        	       0x18d080fc0 mach_msg + 24
+4   Electron Framework            	       0x11dbd1350 v8::Value::Int32Value(v8::Local<v8::Context>) const + 235172
+5   Electron Framework            	       0x11dbd0080 v8::Value::Int32Value(v8::Local<v8::Context>) const + 230356
+6   Electron Framework            	       0x11dbcf8ec v8::Value::Int32Value(v8::Local<v8::Context>) const + 228416
+7   Electron Framework            	       0x11dbcf7bc v8::Value::Int32Value(v8::Local<v8::Context>) const + 228112
+8   Electron Framework            	       0x11df83e10 v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>) + 78844
+9   libsystem_pthread.dylib       	       0x18d0c4c58 _pthread_start + 136
+10  libsystem_pthread.dylib       	       0x18d0bfc1c thread_start + 8
+
+Thread 43:
+
+Thread 44:
+
+
+Thread 0 crashed with ARM Thread State (64-bit):
+    x0: 0x000000016ba680c8   x1: 0x0000012401873ca0   x2: 0x000000000000000d   x3: 0x000000018d0cba10
+    x4: 0x000000016ba68180   x5: 0x0000000000000010   x6: 0x000000000000000a   x7: 0x0000000000001000
+    x8: 0x0000000000000000   x9: 0x0000000000000000  x10: 0x0000000000000000  x11: 0x0000000000000002
+   x12: 0x0000000000000000  x13: 0x0000000000000000  x14: 0x0000012401873cac  x15: 0x000000002e657962
+   x16: 0x000000018d0bf944  x17: 0x00000001f9b12240  x18: 0x0000000000000000  x19: 0x000000000000007c
+   x20: 0x000000016ba68740  x21: 0x000000016ba68548  x22: 0x00000001284d3000  x23: 0x000000000000007d
+   x24: 0x000000000000007d  x25: 0x0000000000000002  x26: 0x0000000000000000  x27: 0x000000016ba68580
+   x28: 0x0000012401873c30   fp: 0x000000016ba68530   lr: 0x00000001222a5e80
+    sp: 0x000000016ba68100   pc: 0x00000001222a5f4c cpsr: 0x60000000
+   far: 0x0000000000000000  esr: 0xf2000000 (Breakpoint) brk 0
+
+Binary Images:
+       0x104394000 -        0x104397fff com.microsoft.VSCode (1.151.1) <4c4c44c9-5555-3144-a1bd-fa72a7bc0632> /Applications/Visual Studio Code.app/Contents/MacOS/Code
+       0x11cdc8000 -        0x127e27fff com.github.Electron.framework (*) <4c4c4420-5555-3144-a1aa-8c03992103b3> /Applications/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework
+       0x10440c000 -        0x104423fff com.github.Squirrel (1.0) <4c4c44cb-5555-3144-a1ae-a0c752205593> /Applications/Visual Studio Code.app/Contents/Frameworks/Squirrel.framework/Versions/A/Squirrel
+       0x1043ac000 -        0x1043ebfff com.electron.reactive (3.1.0) <4c4c445c-5555-3144-a12c-20b17fefe8da> /Applications/Visual Studio Code.app/Contents/Frameworks/ReactiveObjC.framework/Versions/A/ReactiveObjC
+       0x10448c000 -        0x10449ffff com.electron.mantle (1.0) <4c4c447c-5555-3144-a1bc-a69cf69856b9> /Applications/Visual Studio Code.app/Contents/Frameworks/Mantle.framework/Versions/A/Mantle
+       0x1044b4000 -        0x10464bfff libffmpeg.dylib (*) <4c4c445a-5555-3144-a147-8c87ee644d57> /Applications/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Libraries/libffmpeg.dylib
+       0x109350000 -        0x10935bfff libobjc-trampolines.dylib (*) <8f739519-3786-3f38-b345-8f19ec9579bd> /usr/lib/libobjc-trampolines.dylib
+       0x1096e8000 -        0x109703fff com.apple.security.csparser (3.0) <c32078d9-eea5-3d41-bd99-3f592c45ccf7> /System/Library/Frameworks/Security.framework/Versions/A/PlugIns/csparser.bundle/Contents/MacOS/csparser
+       0x1096c4000 -        0x1096cbfff vscode-policy-watcher.node (*) <430c0880-671f-397a-9cc0-fed5a10b1e87> /Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@vscode/policy-watcher/build/Release/vscode-policy-watcher.node
+       0x18d104000 -        0x18d66291f com.apple.CoreFoundation (6.9) <f9299355-bb41-3a69-9dd7-fb7b89839b49> /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+       0x199ec0000 -        0x19a1bb11f com.apple.HIToolbox (2.1.1) <e9a53288-4486-3863-895d-c846cd665113> /System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox
+       0x191586000 -        0x192ca949f com.apple.AppKit (6.9) <cdec092c-f409-3277-a8d6-1afc9be13c4d> /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+       0x18ccd9000 -        0x18cd8c523 dyld (*) <57f4e7e7-a497-38bb-a3d2-a459c622460b> /usr/lib/dyld
+               0x0 - 0xffffffffffffffff ??? (*) <00000000-0000-0000-0000-000000000000> ???
+       0x18d0cb000 -        0x18d0d3963 libsystem_platform.dylib (*) <8bc876d3-95bb-3d23-b7cb-0948531e49eb> /usr/lib/system/libsystem_platform.dylib
+       0x18d0be000 -        0x18d0cab3b libsystem_pthread.dylib (*) <275d7230-23c1-32ef-b22b-14f61e30aa89> /usr/lib/system/libsystem_pthread.dylib
+       0x18d080000 -        0x18d0bd2f7 libsystem_kernel.dylib (*) <abe830c7-cbe9-3fec-8f6d-97e5c691bd54> /usr/lib/system/libsystem_kernel.dylib
+       0x18cf07000 -        0x18cf4e23f libdispatch.dylib (*) <7202da41-6af6-3268-9ea3-00013af42d10> /usr/lib/system/libdispatch.dylib
+       0x18e974000 -        0x18f95a8df com.apple.Foundation (6.9) <49a6a088-0b56-326b-a449-26304d8aa0fe> /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+       0x197936000 -        0x19795f0df com.apple.coreservices.SharedFileList (225) <71aa0d12-cb6d-3a88-a9be-d7c00cf8359a> /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SharedFileList.framework/Versions/A/SharedFileList
+
+External Modification Summary:
+  Calls made by other processes targeting this process:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+  Calls made by this process:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+  Calls made by all processes on this machine:
+    task_for_pid: 0
+    thread_create: 0
+    thread_set_state: 0
+
+VM Region Summary:
+ReadOnly portion of Libraries: Total=2.0G resident=0K(0%) swapped_out_or_unallocated=2.0G(100%)
+Writable regions: Total=700.7M written=1170K(0%) resident=1170K(0%) swapped_out=0K(0%) unallocated=699.5M(100%)
+
+                                VIRTUAL   REGION 
+REGION TYPE                        SIZE    COUNT (non-coalesced) 
+===========                     =======  ======= 
+Activity Tracing                   256K        1 
+CoreGraphics                        32K        2 
+Dispatch continuations            48.0M        1 
+Foundation                          32K        2 
+Kernel Alloc Once                   32K        1 
+MALLOC                            21.0M       12 
+MALLOC guard page                 3232K        4 
+Memory Tag 22                     64.0M        1 
+Memory Tag 253                    48.0G      469 
+Memory Tag 255                     1.4T      144 
+Memory Tag 255 (reserved)          384K        6         reserved VM address space (unallocated)
+PROTECTED_MEMORY                    16K        1 
+STACK GUARD                       56.7M       45 
+Stack                            247.5M       45 
+VM_ALLOCATE                       2480K       23 
+__AUTH                            6049K      641 
+__AUTH_CONST                      90.0M     1031 
+__CTF                               824        1 
+__DATA                            37.9M      985 
+__DATA_CONST                      41.1M     1046 
+__DATA_DIRTY                      8382K      881 
+__FONT_DATA                        2352        1 
+__LINKEDIT                       576.3M       10 
+__OBJC_RO                         79.2M        1 
+__OBJC_RW                         2600K        1 
+__TEXT                             1.4G     1068 
+__TPRO_CONST                       128K        2 
+mapped file                      242.1M       27 
+page table in kernel              1170K        1 
+shared memory                      864K       14 
+===========                     =======  ======= 
+TOTAL                              1.4T     6467 
+TOTAL, minus reserved VM space     1.4T     6467 
+
+
+-----------
+Full Report
+-----------
+
+{"app_name":"Code","timestamp":"2026-12-25 19:28:18.00 -0600","app_version":"1.151.1","slice_uuid":"4c4c44c9-5555-3144-a1bd-fa72a7bc0632","build_version":"1.151.1","platform":1,"bundleID":"com.microsoft.VSCode","share_with_app_devs":1,"is_first_party":0,"bug_type":"309","os_version":"macOS 26.7.3 (25G342)","roots_installed":0,"name":"Code","incident_id":"295C6CF6-64B9-449E-923A-5A8D1573B8B3"}
+{
+  "uptime" : 280000,
+  "procRole" : "Background",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "Mac17,5",
+  "coalitionID" : 50558,
+  "osVersion" : {
+    "train" : "macOS 26.7.3",
+    "build" : "25G342",
+    "releaseType" : "User"
+  },
+  "captureTime" : "2026-12-25 19:28:14.9105 -0600",
+  "codeSigningMonitor" : 2,
+  "incident" : "295C6CF6-64B9-449E-923A-5A8D1573B8B3",
+  "pid" : 71969,
+  "translated" : false,
+  "cpuType" : "ARM-64",
+  "procLaunch" : "2026-12-25 19:28:03.6440 -0600",
+  "procStartAbsTime" : 6846465371441,
+  "procExitAbsTime" : 6846735592990,
+  "procName" : "Code",
+  "procPath" : "\/Applications\/Visual Studio Code.app\/Contents\/MacOS\/Code",
+  "bundleInfo" : {"CFBundleShortVersionString":"1.151.1","CFBundleVersion":"1.151.1","CFBundleIdentifier":"com.microsoft.VSCode"},
+  "storeInfo" : {"deviceIdentifierForVendor":"57D91C59-74D8-52BC-B285-2820968C7515","thirdParty":true},
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.microsoft.VSCode",
+  "crashReporterKey" : "8B1A14DA-A992-B569-3CD1-1AADD71002A5",
+  "appleIntelligenceStatus" : {"state":"available"},
+  "developerMode" : 1,
+  "bootProgressRegister" : "0x2f000008",
+  "codeSigningID" : "com.microsoft.VSCode",
+  "codeSigningTeamID" : "UBF8T346G9",
+  "codeSigningFlags" : 570503953,
+  "codeSigningValidationCategory" : 6,
+  "codeSigningTrustLevel" : 4294967295,
+  "codeSigningAuxiliaryInfo" : 0,
+  "instructionByteStream" : {"beforePC":"RDGLmuADAJEDAQmLBQETiwkAAJTf\/\/8XP+XklMBXArAAvBaRaSVSlw==","atPC":"AAAg1AAAQNQgACDU\/wMB0fRPAqn9ewOp\/cMAkeMTAanlGwCpEwBA+Q=="},
+  "bootSessionUUID" : "A533E1D9-EE45-43DB-96C8-88E7B6C9F936",
+  "wakeTime" : 1783,
+  "sleepWakeUUID" : "238BBA54-6E0B-491C-AFC8-AF1137DA53FB",
+  "sip" : "enabled",
+  "exception" : {"codes":"0x0000000000000001, 0x00000001222a5f4c","rawCodes":[1,4868169548],"type":"EXC_BREAKPOINT","signal":"SIGTRAP"},
+  "termination" : {"flags":0,"code":5,"namespace":"SIGNAL","indicator":"Trace\/BPT trap: 5","byProc":"exc handler","byPid":71969},
+  "os_fault" : {"process":"Code"},
+  "extMods" : {"caller":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"system":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"targeted":{"thread_create":0,"thread_set_state":0,"task_for_pid":0},"warnings":0},
+  "faultingThread" : 0,
+  "threads" : [{"threadState":{"x":[{"value":6101041352},{"value":1254156090528},{"value":13},{"value":6661388816},{"value":6101041536},{"value":16},{"value":10},{"value":4096},{"value":0},{"value":0},{"value":0},{"value":2},{"value":0},{"value":0},{"value":1254156090540},{"value":778402146},{"value":6661339460,"symbolLocation":0,"symbol":"pthread_mutex_unlock"},{"value":8484102720,"symbolLocation":0,"symbol":"_main_thread"},{"value":0},{"value":124},{"value":6101043008},{"value":6101042504},{"value":4971114496,"symbolLocation":34208,"symbol":"v8_inspector::protocol::Debugger::API::Paused::ReasonEnum::Step"},{"value":125},{"value":125},{"value":2},{"value":0},{"value":6101042560},{"value":1254156090416}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4868169344},"cpsr":{"value":1610612736},"fp":{"value":6101042480},"sp":{"value":6101041408},"esr":{"value":4060086272,"description":"(Breakpoint) brk 0"},"pc":{"value":4868169548,"matchesCrashFrame":1},"far":{"value":0}},"id":5759832,"triggered":true,"name":"CrBrowserMain","queue":"com.apple.main-thread","frames":[{"imageOffset":88989516,"symbol":"ares_dns_rr_get_ttl","symbolLocation":2781552,"imageIndex":1},{"imageOffset":20415104,"symbol":"cppgc::internal::PersistentRegionBase::Iterate(cppgc::internal::RootVisitor&)","symbolLocation":247944,"imageIndex":1},{"imageOffset":88989700,"symbol":"ares_dns_rr_get_ttl","symbolLocation":2781736,"imageIndex":1},{"imageOffset":24661256,"symbol":"node::EmbedderSnapshotData::CanUseCustomSnapshotPerIsolate()","symbolLocation":14840,"imageIndex":1},{"imageOffset":72463020,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6007600,"imageIndex":1},{"imageOffset":72458444,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6003024,"imageIndex":1},{"imageOffset":72463040,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6007620,"imageIndex":1},{"imageOffset":72455976,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6000556,"imageIndex":1},{"imageOffset":72480428,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6025008,"imageIndex":1},{"imageOffset":72481664,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":6026244,"imageIndex":1},{"imageOffset":70819488,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":4364068,"imageIndex":1},{"imageOffset":31571000,"symbol":"node::crypto::SecureContext::GetConstructorTemplate(node::Environment*)","symbolLocation":150900,"imageIndex":1},{"imageOffset":31570500,"symbol":"node::crypto::SecureContext::GetConstructorTemplate(node::Environment*)","symbolLocation":150400,"imageIndex":1},{"imageOffset":71147544,"symbol":"_v8_internal_Node_Print(void*)","symbolLocation":4692124,"imageIndex":1},{"imageOffset":2459464,"symbol":"v8::MicrotasksScope::MicrotasksScope(v8::Local<v8::Context>, v8::MicrotasksScope::Type)","symbolLocation":46324,"imageIndex":1},{"imageOffset":39278648,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":467668,"imageIndex":1},{"imageOffset":1789292,"symbol":"v8::api_internal::GetFunctionTemplateData(v8::Isolate*, v8::Local<v8::Data>)","symbolLocation":25596,"imageIndex":1},{"imageOffset":39277684,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466704,"imageIndex":1},{"imageOffset":516016,"symbol":"__CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__","symbolLocation":28,"imageIndex":9},{"imageOffset":515908,"symbol":"__CFRunLoopDoSource0","symbolLocation":172,"imageIndex":9},{"imageOffset":515248,"symbol":"__CFRunLoopDoSources0","symbolLocation":232,"imageIndex":9},{"imageOffset":510164,"symbol":"__CFRunLoopRun","symbolLocation":820,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":775520,"symbol":"RunCurrentEventLoopInMode","symbolLocation":320,"imageIndex":10},{"imageOffset":788668,"symbol":"ReceiveNextEventCommon","symbolLocation":488,"imageIndex":10},{"imageOffset":2400588,"symbol":"_BlockUntilNextEventMatchingListInMode","symbolLocation":48,"imageIndex":10},{"imageOffset":7230416,"symbol":"_DPSBlockUntilNextEventMatchingListInMode","symbolLocation":228,"imageIndex":11},{"imageOffset":233604,"symbol":"_DPSNextEvent","symbolLocation":576,"imageIndex":11},{"imageOffset":12380524,"symbol":"-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]","symbolLocation":688,"imageIndex":11},{"imageOffset":12379768,"symbol":"-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]","symbolLocation":72,"imageIndex":11},{"imageOffset":180540,"symbol":"-[NSApplication run]","symbolLocation":368,"imageIndex":11},{"imageOffset":34620656,"symbol":"node::modules::BindingData::Deserialize(v8::Local<v8::Context>, v8::Local<v8::Object>, int, node::InternalFieldInfoBase*)","symbolLocation":111740,"imageIndex":1},{"imageOffset":39277332,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466352,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":31574336,"symbol":"node::crypto::SecureContext::GetConstructorTemplate(node::Environment*)","symbolLocation":154236,"imageIndex":1},{"imageOffset":31572692,"symbol":"node::crypto::SecureContext::GetConstructorTemplate(node::Environment*)","symbolLocation":152592,"imageIndex":1},{"imageOffset":29007508,"symbol":"uv_guess_handle","symbolLocation":8676,"imageIndex":1},{"imageOffset":30177780,"symbol":"node::loader::ModuleWrap::CompileSourceTextModule(node::Realm*, v8::Local<v8::String>, v8::Local<v8::String>, int, int, v8::Local<v8::PrimitiveArray>, std::__Cr::optional<v8::ScriptCompiler::CachedData*>, bool*)","symbolLocation":1732,"imageIndex":1},{"imageOffset":28657708,"symbol":"ElectronMain","symbolLocation":388,"imageIndex":1},{"imageOffset":132324,"symbol":"start","symbolLocation":6992,"imageIndex":12}]},{"id":5760283,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":40962},{"value":5632},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6101605888},"sp":{"value":6101605856},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760284,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":41730},{"value":46593},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6102179328},"sp":{"value":6102179296},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760285,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":40450},{"value":10240},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6102752768},"sp":{"value":6102752736},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760326,"name":"com.apple.NSEventThread","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":129755256979456},{"value":0},{"value":129755256979456},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":30211},{"value":0},{"value":18446744073709551569},{"value":8507439424},{"value":0},{"value":4294967295},{"value":2},{"value":129755256979456},{"value":0},{"value":129755256979456},{"value":21592279046},{"value":6103326856},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":18446744073709550527},{"value":4412409862}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6103326704},"sp":{"value":6103326624},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":516440,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":9},{"imageOffset":510532,"symbol":"__CFRunLoopRun","symbolLocation":1188,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":1420460,"symbol":"_NSEventThread","symbolLocation":184,"imageIndex":11},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760330,"name":"PerfettoTrace","threadState":{"x":[{"value":4},{"value":0},{"value":0},{"value":1236953852224},{"value":1},{"value":0},{"value":0},{"value":1873313359},{"value":0},{"value":36},{"value":36},{"value":1},{"value":0},{"value":1236951011328},{"value":4294705156},{"value":4294945451},{"value":369},{"value":6111752192},{"value":0},{"value":1236951829384},{"value":1236953485856},{"value":1236951829120},{"value":1},{"value":12297829382473034411},{"value":1},{"value":1},{"value":0},{"value":1},{"value":40451}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4783390880},"cpsr":{"value":2684354560},"fp":{"value":6111751568},"sp":{"value":6111751312},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661131176},"far":{"value":0}},"frames":[{"imageOffset":52136,"symbol":"kevent64","symbolLocation":8,"imageIndex":16},{"imageOffset":4210848,"symbol":"v8::Function::GetName() const","symbolLocation":181048,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760331,"name":"ThreadPoolServiceThread","threadState":{"x":[{"value":4},{"value":0},{"value":0},{"value":1254131727232},{"value":3},{"value":0},{"value":0},{"value":0},{"value":0},{"value":12},{"value":12},{"value":16384},{"value":112},{"value":16383},{"value":4294574086},{"value":4294945451},{"value":369},{"value":14913984},{"value":0},{"value":1236951831688},{"value":1236953487392},{"value":1236951831424},{"value":1},{"value":12297829382473034411},{"value":1},{"value":1},{"value":0},{"value":1},{"value":35331}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4783390880},"cpsr":{"value":2684354560},"fp":{"value":6120172944},"sp":{"value":6120172688},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661131176},"far":{"value":0}},"frames":[{"imageOffset":52136,"symbol":"kevent64","symbolLocation":8,"imageIndex":16},{"imageOffset":4210848,"symbol":"v8::Function::GetName() const","symbolLocation":181048,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39263524,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":452544,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760332,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":170437187207168},{"value":0},{"value":170437187207168},{"value":32},{"value":60396},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":39683},{"value":4294945451},{"value":18446744073709551569},{"value":1236952039168},{"value":0},{"value":60396},{"value":32},{"value":170437187207168},{"value":0},{"value":170437187207168},{"value":17179870466},{"value":6128593472},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6128592704},"sp":{"value":6128592624},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760333,"name":"ThreadPoolBackgroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":168238163951616},{"value":0},{"value":168238163951616},{"value":32},{"value":60412},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":39171},{"value":4294945451},{"value":18446744073709551569},{"value":4868608740,"symbolLocation":3220744,"symbol":"ares_dns_rr_get_ttl"},{"value":0},{"value":60412},{"value":32},{"value":168238163951616},{"value":0},{"value":168238163951616},{"value":17179870466},{"value":6137014848},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6137014080},"sp":{"value":6137014000},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710976,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228372,"imageIndex":1},{"imageOffset":14710696,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228092,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760334,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":159442070929408},{"value":0},{"value":159442070929408},{"value":32},{"value":60407},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":37123},{"value":4294945451},{"value":18446744073709551569},{"value":1236952042752},{"value":0},{"value":60407},{"value":32},{"value":159442070929408},{"value":0},{"value":159442070929408},{"value":17179870466},{"value":6145436224},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6145435456},"sp":{"value":6145435376},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760336,"name":"Chrome_IOThread","threadState":{"x":[{"value":4},{"value":0},{"value":0},{"value":1254140802640},{"value":2},{"value":0},{"value":0},{"value":0},{"value":0},{"value":100000},{"value":9223372036854775808},{"value":285280595000},{"value":285280595059},{"value":89},{"value":1254140618480},{"value":4294945451},{"value":369},{"value":6153859072},{"value":0},{"value":1236951841672},{"value":1236953486624},{"value":1236951841408},{"value":1},{"value":12297829382473034411},{"value":1},{"value":1},{"value":0},{"value":1},{"value":45059}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4783390880},"cpsr":{"value":2684354560},"fp":{"value":6153858432},"sp":{"value":6153858176},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661131176},"far":{"value":0}},"frames":[{"imageOffset":52136,"symbol":"kevent64","symbolLocation":8,"imageIndex":16},{"imageOffset":4210848,"symbol":"v8::Function::GetName() const","symbolLocation":181048,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39020252,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":209272,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760337,"name":"MemoryInfra","threadState":{"x":[{"value":268451845},{"value":17179869186},{"value":0},{"value":279288838356992},{"value":0},{"value":279288838356992},{"value":32},{"value":0},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":65027},{"value":4294945451},{"value":18446744073709551569},{"value":6162280448},{"value":0},{"value":0},{"value":32},{"value":279288838356992},{"value":0},{"value":279288838356992},{"value":17179869186},{"value":6162279536},{"value":0},{"value":18446744073709550527},{"value":2}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6162278816},"sp":{"value":6162278736},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":4452904,"symbol":"v8::FunctionTemplate::NewWithCFunctionOverloads(v8::Isolate*, void (*)(v8::FunctionCallbackInfo<v8::Value> const&), v8::Local<v8::Value>, v8::Local<v8::Signature>, int, v8::ConstructorBehavior, v8::SideEffectType, std::__Cr::span<v8::CFunction const, 18446744073709551615ul> const&)","symbolLocation":17588,"imageIndex":1},{"imageOffset":39247896,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":436916,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760338,"name":"DelayedTaskSchedulerWorker","threadState":{"x":[{"value":4},{"value":0},{"value":0},{"value":6170668736},{"value":1024},{"value":0},{"value":0},{"value":0},{"value":1254131832448},{"value":4294967295},{"value":889877603},{"value":16384},{"value":160},{"value":16383},{"value":4294377481},{"value":4294945451},{"value":363},{"value":25288767445504},{"value":0},{"value":1254135562456},{"value":1254131832448},{"value":0},{"value":0},{"value":1},{"value":48},{"value":4972793096},{"value":1000000},{"value":4294967295},{"value":6170668736}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4793011676},"cpsr":{"value":1610612736},"fp":{"value":6170701600},"sp":{"value":6170668656},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661107652},"far":{"value":0}},"frames":[{"imageOffset":28612,"symbol":"kevent","symbolLocation":8,"imageIndex":16},{"imageOffset":13831644,"symbol":"uv__io_poll","symbolLocation":288,"imageIndex":1},{"imageOffset":13829732,"symbol":"uv_run","symbolLocation":184,"imageIndex":1},{"imageOffset":30359116,"symbol":"node::WorkerThreadsTaskRunner::DelayedTaskScheduler::Start()::'lambda'(void*)::__invoke(void*)","symbolLocation":244,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760339,"name":"V8Worker","threadState":{"x":[{"value":4},{"value":0},{"value":26368},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6179122824},{"value":0},{"value":256},{"value":1099511628034},{"value":1099511628034},{"value":256},{"value":0},{"value":1099511628032},{"value":305},{"value":8507437544},{"value":0},{"value":1254133006936},{"value":1254133007000},{"value":6179123424},{"value":0},{"value":0},{"value":26368},{"value":26368},{"value":27136},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6179122944},"sp":{"value":6179122800},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":17097512,"symbol":"node::http2::Http2Stream::Provider::~Provider()","symbolLocation":41948,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760340,"name":"V8Worker","threadState":{"x":[{"value":4},{"value":0},{"value":26368},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6187544200},{"value":0},{"value":256},{"value":1099511628034},{"value":1099511628034},{"value":256},{"value":0},{"value":1099511628032},{"value":305},{"value":8507437544},{"value":0},{"value":1254133006936},{"value":1254133007000},{"value":6187544800},{"value":0},{"value":0},{"value":26368},{"value":26368},{"value":26880},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6187544320},"sp":{"value":6187544176},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":17097512,"symbol":"node::http2::Http2Stream::Provider::~Provider()","symbolLocation":41948,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760341,"name":"V8Worker","threadState":{"x":[{"value":260},{"value":0},{"value":26624},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6195965576},{"value":0},{"value":256},{"value":1099511628034},{"value":1099511628034},{"value":256},{"value":0},{"value":1099511628032},{"value":305},{"value":8507437544},{"value":0},{"value":1254133006936},{"value":1254133007000},{"value":6195966176},{"value":0},{"value":0},{"value":26624},{"value":26624},{"value":27392},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6195965696},"sp":{"value":6195965552},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":17097512,"symbol":"node::http2::Http2Stream::Provider::~Provider()","symbolLocation":41948,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760342,"name":"SignalInspector","threadState":{"x":[{"value":14},{"value":6196047688},{"value":0},{"value":6196047968},{"value":6196047672},{"value":15},{"value":32210693019496563},{"value":0},{"value":2975331841017053325},{"value":2975331841017053325},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":18446744073709551580},{"value":8507446200},{"value":0},{"value":4971628288},{"value":4971626496},{"value":4971628352},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4779204732},"cpsr":{"value":1610612736},"fp":{"value":6196047808},"sp":{"value":6196047760},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082032},"far":{"value":0}},"frames":[{"imageOffset":2992,"symbol":"semaphore_wait_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":24700,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760343,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":514},{"value":46593},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6196616704},"sp":{"value":6196616672},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760344,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":770},{"value":46336},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6197190144},"sp":{"value":6197190112},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760345,"threadState":{"x":[{"value":6197753544},{"value":5},{"value":8818153848},{"value":6197763056},{"value":0},{"value":0},{"value":6197763256},{"value":6197763184},{"value":8818130992},{"value":5960},{"value":6197753584},{"value":6657946607},{"value":8818130507},{"value":46},{"value":8818130506},{"value":1855210269},{"value":0},{"value":8507579616},{"value":0},{"value":6197763344},{"value":8818153848},{"value":8818125032},{"value":6197763063},{"value":5960},{"value":0},{"value":28816},{"value":8818130992},{"value":0},{"value":8818125032}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6657642880},"cpsr":{"value":2147483648},"fp":{"value":6197754192},"sp":{"value":6197753520},"esr":{"value":2449473543,"description":"(Data Abort) byte read Translation fault"},"pc":{"value":6657642556},"far":{"value":8818130992}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":393276,"symbol":"dyld3::MachOFile::trieWalk(Diagnostics&, unsigned char const*, unsigned char const*, char const*)","symbolLocation":124,"imageIndex":12},{"imageOffset":307808,"symbol":"dyld4::Loader::hasExportedSymbol(Diagnostics&, dyld4::RuntimeState&, char const*, dyld4::Loader::ExportedSymbolMode, dyld4::Loader::ResolverMode, dyld4::Loader::ResolvedSymbol*, dyld3::Array<dyld4::Loader const*>*) const","symbolLocation":380,"imageIndex":12},{"imageOffset":52616,"symbol":"dyld4::APIs::dlsym(void*, char const*)","symbolLocation":1428,"imageIndex":12},{"imageOffset":10988080,"symbol":"___NSSoftLinkFileProvider_block_invoke","symbolLocation":52,"imageIndex":18},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":17968,"symbol":"_dispatch_once_callout","symbolLocation":32,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760348,"name":"NetworkConfigWatcher","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":211119117434880},{"value":1930879977},{"value":211119117434880},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":49155},{"value":0},{"value":18446744073709551569},{"value":8507439424},{"value":0},{"value":4294967295},{"value":2},{"value":211119117434880},{"value":1930879977},{"value":211119117434880},{"value":21592279046},{"value":6206184840},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":18446744073709550527},{"value":4412409862}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6206184688},"sp":{"value":6206184608},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":516440,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":9},{"imageOffset":510532,"symbol":"__CFRunLoopRun","symbolLocation":1188,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":367700,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":212,"imageIndex":18},{"imageOffset":89280988,"symbol":"ares_dns_rr_get_ttl","symbolLocation":3073024,"imageIndex":1},{"imageOffset":39277332,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466352,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760350,"name":"CrShutdownDetector","threadState":{"x":[{"value":4},{"value":0},{"value":4},{"value":6206271587},{"value":6206270920},{"value":18},{"value":0},{"value":0},{"value":18},{"value":8484151832,"symbolLocation":0,"symbol":"_current_pid"},{"value":8026668483491361347},{"value":2},{"value":160},{"value":16383},{"value":4294377481},{"value":4294945451},{"value":3},{"value":8507446200},{"value":0},{"value":1254154489840},{"value":16},{"value":6206270992},{"value":4},{"value":4972898624,"symbolLocation":97752,"symbol":"cppgc::internal::CagedHeapBase::g_age_table_size_"},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4824304128},"cpsr":{"value":1610612736},"fp":{"value":6206271344},"sp":{"value":6206270992},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661085468},"far":{"value":0}},"frames":[{"imageOffset":6428,"symbol":"read","symbolLocation":8,"imageIndex":16},{"imageOffset":45124096,"symbol":"v8::BackingStore::MaxByteLength() const","symbolLocation":76004,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760351,"name":"NetworkConfigWatcher","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":256199094173696},{"value":0},{"value":256199094173696},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":59651},{"value":0},{"value":18446744073709551569},{"value":8507439424},{"value":0},{"value":4294967295},{"value":2},{"value":256199094173696},{"value":0},{"value":256199094173696},{"value":21592279046},{"value":6214688136},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":18446744073709550527},{"value":4412409862}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6214687984},"sp":{"value":6214687904},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":516440,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":9},{"imageOffset":510532,"symbol":"__CFRunLoopRun","symbolLocation":1188,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":367700,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":212,"imageIndex":18},{"imageOffset":89280988,"symbol":"ares_dns_rr_get_ttl","symbolLocation":3073024,"imageIndex":1},{"imageOffset":39277332,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466352,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760352,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":251801047662592},{"value":0},{"value":251801047662592},{"value":32},{"value":60406},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":58627},{"value":14989},{"value":18446744073709551569},{"value":6223114240},{"value":0},{"value":60406},{"value":32},{"value":251801047662592},{"value":0},{"value":251801047662592},{"value":17179870466},{"value":6223112768},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6223112000},"sp":{"value":6223111920},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760353,"name":"ThreadPoolSingleThreadForegroundBlocking","threadState":{"x":[{"value":29},{"value":0},{"value":0},{"value":6231532288},{"value":1254154997708},{"value":15},{"value":101},{"value":48},{"value":15},{"value":7867634009205069103},{"value":69168},{"value":16384},{"value":160},{"value":16383},{"value":4294377481},{"value":4294945451},{"value":5},{"value":2},{"value":0},{"value":0},{"value":6231532512},{"value":6231532512},{"value":0},{"value":6231532624},{"value":4960440040},{"value":6231533016},{"value":32},{"value":6231533096},{"value":1}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661130480},"cpsr":{"value":0},"fp":{"value":6231531392},"sp":{"value":6231531344},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661084820},"far":{"value":0}},"frames":[{"imageOffset":5780,"symbol":"__open","symbolLocation":8,"imageIndex":16},{"imageOffset":51440,"symbol":"open","symbolLocation":64,"imageIndex":16},{"imageOffset":28573480,"symbol":"uv__cloexec","symbolLocation":296396,"imageIndex":1},{"imageOffset":28571688,"symbol":"uv__cloexec","symbolLocation":294604,"imageIndex":1},{"imageOffset":28566884,"symbol":"uv__cloexec","symbolLocation":289800,"imageIndex":1},{"imageOffset":28562024,"symbol":"uv__cloexec","symbolLocation":284940,"imageIndex":1},{"imageOffset":29830024,"symbol":"uv__threadpool_cleanup","symbolLocation":44212,"imageIndex":1},{"imageOffset":4884692,"symbol":"v8::ValueSerializer::WriteRawBytes(void const*, unsigned long)","symbolLocation":64572,"imageIndex":1},{"imageOffset":4885148,"symbol":"v8::ValueSerializer::WriteRawBytes(void const*, unsigned long)","symbolLocation":65028,"imageIndex":1},{"imageOffset":14714668,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":232064,"imageIndex":1},{"imageOffset":14711108,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228504,"imageIndex":1},{"imageOffset":14710756,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228152,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760354,"name":"CompositorTileWorker1","threadState":{"x":[{"value":260},{"value":0},{"value":0},{"value":0},{"value":0},{"value":161},{"value":0},{"value":0},{"value":6239956488},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8507437544},{"value":0},{"value":1254131586456},{"value":1254131586584},{"value":6239957216},{"value":0},{"value":0},{"value":0},{"value":1},{"value":256},{"value":4972892160,"symbolLocation":91288,"symbol":"cppgc::internal::CagedHeapBase::g_age_table_size_"},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6239956608},"sp":{"value":6239956464},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":34128528,"symbol":"uv_inet_pton","symbolLocation":54616,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760357,"frames":[{"imageOffset":2992,"symbol":"semaphore_wait_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":37867620,"symbol":"uv__tcp_close","symbolLocation":128376,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}],"threadState":{"x":[{"value":14},{"value":18446729563378425399},{"value":18446729563378425399},{"value":68719460488},{"value":77992},{"value":0},{"value":0},{"value":0},{"value":1},{"value":2147483649},{"value":1099511628032},{"value":1099511628034},{"value":24},{"value":1099511628032},{"value":1792},{"value":7696581396224},{"value":18446744073709551580},{"value":1254135035008},{"value":0},{"value":1254132088832},{"value":1254130974960},{"value":1254132088832},{"value":1236953828080},{"value":4793008756,"symbolLocation":37992,"symbol":"v8::Object::SetNativeDataProperty(v8::Local<v8::Context>, v8::Local<v8::Name>, void (*)(v8::Local<v8::Name>, v8::PropertyCallbackInfo<v8::Value> const&), void (*)(v8::Local<v8::Name>, v8::Local<v8::Value>, v8::PropertyCallbackInfo<v8::Boolean> const&), v8::Local<v8::Value>, v8::PropertyAttribute, v8::SideEffectType, v8::SideEffectType)"},{"value":4823957392,"symbolLocation":248204,"symbol":"node::PrincipalRealm::inspector_enable_network_tracking() const"},{"value":4817016292,"symbolLocation":97016,"symbol":"uv__tcp_close"},{"value":1},{"value":4823957484,"symbolLocation":248296,"symbol":"node::PrincipalRealm::inspector_enable_network_tracking() const"},{"value":2147483647}],"flavor":"ARM_THREAD_STATE64","lr":{"value":4817047652},"cpsr":{"value":1610612736},"fp":{"value":6248378304},"sp":{"value":6248378192},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082032},"far":{"value":0}}},{"id":5760358,"name":"NetworkNotificationThreadMac","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":230910326734848},{"value":0},{"value":230910326734848},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":53763},{"value":0},{"value":18446744073709551569},{"value":8507439424},{"value":0},{"value":4294967295},{"value":2},{"value":230910326734848},{"value":0},{"value":230910326734848},{"value":21592279046},{"value":6256795016},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":18446744073709550527},{"value":4412409862}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6256794864},"sp":{"value":6256794784},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":516440,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":9},{"imageOffset":510532,"symbol":"__CFRunLoopRun","symbolLocation":1188,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":367700,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":212,"imageIndex":18},{"imageOffset":89280988,"symbol":"ares_dns_rr_get_ttl","symbolLocation":3073024,"imageIndex":1},{"imageOffset":39277332,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466352,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760363,"name":"libuv-worker","threadState":{"x":[{"value":4},{"value":0},{"value":4608},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6265237224},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8507437544},{"value":0},{"value":4972791680},{"value":4972791744},{"value":6265237728},{"value":0},{"value":0},{"value":4608},{"value":4608},{"value":5632},{"value":4294967295},{"value":1}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6265237344},"sp":{"value":6265237200},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":36227516,"symbol":"v8::Object::IsApiWrapper() const","symbolLocation":1884,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760364,"name":"libuv-worker","threadState":{"x":[{"value":4},{"value":0},{"value":3840},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6273674984},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8507437544},{"value":0},{"value":4972791680},{"value":4972791744},{"value":6273675488},{"value":0},{"value":0},{"value":3840},{"value":3840},{"value":4864},{"value":4294967295},{"value":1}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6273675104},"sp":{"value":6273674960},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":36227516,"symbol":"v8::Object::IsApiWrapper() const","symbolLocation":1884,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760365,"name":"libuv-worker","threadState":{"x":[{"value":260},{"value":0},{"value":4608},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6282112744},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8507437544},{"value":0},{"value":4972791680},{"value":4972791744},{"value":6282113248},{"value":0},{"value":0},{"value":4608},{"value":4608},{"value":5376},{"value":4294967295},{"value":1}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6282112864},"sp":{"value":6282112720},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":36227516,"symbol":"v8::Object::IsApiWrapper() const","symbolLocation":1884,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760366,"name":"libuv-worker","threadState":{"x":[{"value":4},{"value":0},{"value":4096},{"value":0},{"value":0},{"value":160},{"value":0},{"value":0},{"value":6290550504},{"value":0},{"value":0},{"value":2},{"value":2},{"value":0},{"value":0},{"value":0},{"value":305},{"value":8507437544},{"value":0},{"value":4972791680},{"value":4972791744},{"value":6290551008},{"value":0},{"value":0},{"value":4096},{"value":4096},{"value":5120},{"value":4294967295},{"value":1}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661361960},"cpsr":{"value":1610612736},"fp":{"value":6290550624},"sp":{"value":6290550480},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661096716},"far":{"value":0}},"frames":[{"imageOffset":17676,"symbol":"__psynch_cvwait","symbolLocation":8,"imageIndex":16},{"imageOffset":28968,"symbol":"_pthread_cond_wait","symbolLocation":980,"imageIndex":15},{"imageOffset":36227516,"symbol":"v8::Object::IsApiWrapper() const","symbolLocation":1884,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760367,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":106503},{"value":46592},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6291119616},"sp":{"value":6291119584},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760368,"threadState":{"x":[{"value":18446744073709551612},{"value":0},{"value":46593},{"value":0},{"value":46593},{"value":1},{"value":0},{"value":0},{"value":101890},{"value":79872},{"value":52101},{"value":36028797018963960},{"value":18446744073709551615},{"value":67503105},{"value":6664612596,"symbolLocation":0,"symbol":"__CFMacRomanCharToUnicharTable"},{"value":1855210269},{"value":515},{"value":8507437776},{"value":0},{"value":46593},{"value":2},{"value":0},{"value":8484341984,"symbolLocation":216,"symbol":"_MergedGlobals.40"},{"value":1236950949792},{"value":1236950949792},{"value":0},{"value":8509781672,"symbolLocation":432,"symbol":"protocol witness table for _BridgedURL"},{"value":6696005100,"symbolLocation":0,"symbol":"protocol witness for _URLProtocol.bridgeToNSURL() in conformance _BridgedURL"},{"value":8546445144,"symbolLocation":0,"symbol":"value witness table for Logger"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6659549388},"cpsr":{"value":0},"fp":{"value":6291693056},"sp":{"value":6291693024},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661090040},"far":{"value":0}},"queue":"Background Recent Document Resolution (QOS: UNSPECIFIED)","frames":[{"imageOffset":11000,"symbol":"__ulock_wait","symbolLocation":8,"imageIndex":16},{"imageOffset":14540,"symbol":"_dlock_wait","symbolLocation":56,"imageIndex":17},{"imageOffset":225404,"symbol":"_dispatch_once_wait.cold.1","symbolLocation":148,"imageIndex":17},{"imageOffset":14372,"symbol":"_dispatch_once_wait","symbolLocation":60,"imageIndex":17},{"imageOffset":819764,"symbol":"-[NSFileManager _URLForTrashingItemAtURL:create:error:]","symbolLocation":932,"imageIndex":18},{"imageOffset":4445248,"symbol":"_FileManagerImpl.url(for:in:appropriateFor:create:)","symbolLocation":308,"imageIndex":18},{"imageOffset":4403508,"symbol":"@objc _NSFileManagerBridge.url(for:in:appropriateFor:create:)","symbolLocation":164,"imageIndex":18},{"imageOffset":70072,"symbol":"-[NSURL(SFLAdditions) __sfl_isInTrash]","symbolLocation":76,"imageIndex":19},{"imageOffset":64560,"symbol":"+[SFLResolveResult resultByResolvingBookmarkData:options:relativeToURL:]","symbolLocation":172,"imageIndex":19},{"imageOffset":28180,"symbol":"__47-[_SFLItemWrapper initWithItem:listIdentifier:]_block_invoke","symbolLocation":144,"imageIndex":19},{"imageOffset":27136,"symbol":"-[SFLBookmark resolveWithOptions:relativeToURL:error:]","symbolLocation":128,"imageIndex":19},{"imageOffset":26712,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:error:]","symbolLocation":88,"imageIndex":19},{"imageOffset":26100,"symbol":"+[SFLList(LSSharedFileListSupport) resolveItem:resolutionFlags:URL:fsRef:]","symbolLocation":100,"imageIndex":19},{"imageOffset":25792,"symbol":"LSSharedFileListItemResolve","symbolLocation":152,"imageIndex":19},{"imageOffset":2421028,"symbol":"__85-[_NSRecentDocumentInfo resolveByMountingVolumesIfNecessary:queue:completionHandler:]_block_invoke","symbolLocation":96,"imageIndex":11},{"imageOffset":254556,"symbol":"__NSBLOCKOPERATION_IS_CALLING_OUT_TO_A_BLOCK__","symbolLocation":24,"imageIndex":18},{"imageOffset":254252,"symbol":"-[NSBlockOperation main]","symbolLocation":88,"imageIndex":18},{"imageOffset":254156,"symbol":"__NSOPERATION_IS_INVOKING_MAIN__","symbolLocation":16,"imageIndex":18},{"imageOffset":251096,"symbol":"-[NSOperation start]","symbolLocation":640,"imageIndex":18},{"imageOffset":250448,"symbol":"__NSOPERATIONQUEUE_IS_STARTING_AN_OPERATION__","symbolLocation":16,"imageIndex":18},{"imageOffset":250176,"symbol":"__NSOQSchedule_f","symbolLocation":164,"imageIndex":18},{"imageOffset":69380,"symbol":"_dispatch_block_async_invoke2","symbolLocation":148,"imageIndex":17},{"imageOffset":111792,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":17},{"imageOffset":25032,"symbol":"_dispatch_continuation_pop","symbolLocation":596,"imageIndex":17},{"imageOffset":22596,"symbol":"_dispatch_async_redirect_invoke","symbolLocation":580,"imageIndex":17},{"imageOffset":80256,"symbol":"_dispatch_root_queue_drain","symbolLocation":360,"imageIndex":17},{"imageOffset":82208,"symbol":"_dispatch_worker_thread2","symbolLocation":184,"imageIndex":17},{"imageOffset":11908,"symbol":"_pthread_wqthread","symbolLocation":232,"imageIndex":15},{"imageOffset":7184,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":15}]},{"id":5760369,"frames":[],"threadState":{"x":[{"value":6292271104},{"value":79619},{"value":6291734528},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6292271104},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661340168},"far":{"value":0}}},{"id":5760370,"frames":[],"threadState":{"x":[{"value":6292844544},{"value":47659},{"value":6292307968},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6292844544},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661340168},"far":{"value":0}}},{"id":5760371,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":336463443001344},{"value":0},{"value":336463443001344},{"value":32},{"value":60411},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":78339},{"value":4294945451},{"value":18446744073709551569},{"value":4868608740,"symbolLocation":3220744,"symbol":"ares_dns_rr_get_ttl"},{"value":0},{"value":60411},{"value":32},{"value":336463443001344},{"value":0},{"value":336463443001344},{"value":17179870466},{"value":6301264448},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6301263680},"sp":{"value":6301263600},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760372,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":308975652306944},{"value":0},{"value":308975652306944},{"value":32},{"value":60412},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":71939},{"value":4294945451},{"value":18446744073709551569},{"value":4868608740,"symbolLocation":3220744,"symbol":"ares_dns_rr_get_ttl"},{"value":0},{"value":60412},{"value":32},{"value":308975652306944},{"value":0},{"value":308975652306944},{"value":17179870466},{"value":6309685824},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6309685056},"sp":{"value":6309684976},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760373,"name":"NetworkConfigWatcher","threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":316672233701376},{"value":0},{"value":316672233701376},{"value":2},{"value":4294967295},{"value":0},{"value":17179869184},{"value":0},{"value":2},{"value":0},{"value":0},{"value":73731},{"value":0},{"value":18446744073709551569},{"value":8507439424},{"value":0},{"value":4294967295},{"value":2},{"value":316672233701376},{"value":0},{"value":316672233701376},{"value":21592279046},{"value":6318103944},{"value":8589934592,"symbolLocation":216,"symbol":"_OBJC_$_INSTANCE_VARIABLES_BMUserProofingEvent"},{"value":18446744073709550527},{"value":4412409862}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6318103792},"sp":{"value":6318103712},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":516440,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":160,"imageIndex":9},{"imageOffset":510532,"symbol":"__CFRunLoopRun","symbolLocation":1188,"imageIndex":9},{"imageOffset":1373448,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":532,"imageIndex":9},{"imageOffset":367700,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":212,"imageIndex":18},{"imageOffset":89280988,"symbol":"ares_dns_rr_get_ttl","symbolLocation":3073024,"imageIndex":1},{"imageOffset":39277332,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":466352,"imageIndex":1},{"imageOffset":20775580,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":78448,"imageIndex":1},{"imageOffset":20773848,"symbol":"node::StringBytes::StorageSize(v8::Isolate*, v8::Local<v8::Value>, node::encoding)","symbolLocation":76716,"imageIndex":1},{"imageOffset":39269976,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":458996,"imageIndex":1},{"imageOffset":39270344,"symbol":"v8::internal::compiler::CompilationDependencies::FieldTypeDependencyOffTheRecord(v8::internal::compiler::MapRef, v8::internal::compiler::MapRef, v8::internal::InternalIndex, v8::internal::compiler::ObjectRef) const","symbolLocation":459364,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760374,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":329866373234688},{"value":0},{"value":329866373234688},{"value":32},{"value":60412},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":76803},{"value":851002217},{"value":18446744073709551569},{"value":2578920405},{"value":0},{"value":60412},{"value":32},{"value":329866373234688},{"value":0},{"value":329866373234688},{"value":17179870466},{"value":6326528576},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6326527808},"sp":{"value":6326527728},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760375,"name":"ThreadPoolForegroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":312274187190272},{"value":0},{"value":312274187190272},{"value":32},{"value":60412},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":72707},{"value":851002217},{"value":18446744073709551569},{"value":2578920405},{"value":0},{"value":60412},{"value":32},{"value":312274187190272},{"value":0},{"value":312274187190272},{"value":17179870466},{"value":6334949952},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6334949184},"sp":{"value":6334949104},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710808,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228204,"imageIndex":1},{"imageOffset":14710640,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228036,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760376,"name":"ThreadPoolBackgroundWorker","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":328766861606912},{"value":0},{"value":328766861606912},{"value":32},{"value":60412},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":76547},{"value":16848336},{"value":18446744073709551569},{"value":16848336},{"value":0},{"value":60412},{"value":32},{"value":328766861606912},{"value":0},{"value":328766861606912},{"value":17179870466},{"value":6343371328},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6343370560},"sp":{"value":6343370480},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14710976,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228372,"imageIndex":1},{"imageOffset":14710696,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228092,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760377,"name":"ThreadPoolSingleThreadSharedForeground","threadState":{"x":[{"value":268451845},{"value":17179869442},{"value":0},{"value":327667349979136},{"value":0},{"value":327667349979136},{"value":32},{"value":60411},{"value":0},{"value":17179869184},{"value":32},{"value":0},{"value":0},{"value":0},{"value":76291},{"value":115936},{"value":18446744073709551569},{"value":17141744},{"value":0},{"value":60411},{"value":32},{"value":327667349979136},{"value":0},{"value":327667349979136},{"value":17179870466},{"value":6351792704},{"value":0},{"value":18446744073709550527},{"value":1282}],"flavor":"ARM_THREAD_STATE64","lr":{"value":6661158308},"cpsr":{"value":0},"fp":{"value":6351791936},"sp":{"value":6351791856},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661082164},"far":{"value":0}},"frames":[{"imageOffset":3124,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":16},{"imageOffset":79268,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":16},{"imageOffset":39360,"symbol":"mach_msg_overwrite","symbolLocation":480,"imageIndex":16},{"imageOffset":4032,"symbol":"mach_msg","symbolLocation":24,"imageIndex":16},{"imageOffset":14717776,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":235172,"imageIndex":1},{"imageOffset":14712960,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":230356,"imageIndex":1},{"imageOffset":14711020,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228416,"imageIndex":1},{"imageOffset":14710716,"symbol":"v8::Value::Int32Value(v8::Local<v8::Context>) const","symbolLocation":228112,"imageIndex":1},{"imageOffset":18595344,"symbol":"v8::Object::GetPrivate(v8::Local<v8::Context>, v8::Local<v8::Private>)","symbolLocation":78844,"imageIndex":1},{"imageOffset":27736,"symbol":"_pthread_start","symbolLocation":136,"imageIndex":15},{"imageOffset":7196,"symbol":"thread_start","symbolLocation":8,"imageIndex":15}]},{"id":5760379,"frames":[],"threadState":{"x":[{"value":6352367616},{"value":89859},{"value":6351831040},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6352367616},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661340168},"far":{"value":0}}},{"id":5760380,"frames":[],"threadState":{"x":[{"value":6352941056},{"value":129539},{"value":6352404480},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":0},"fp":{"value":0},"sp":{"value":6352941056},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6661340168},"far":{"value":0}}}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4365828096,
+    "CFBundleShortVersionString" : "1.151.1",
+    "CFBundleIdentifier" : "com.microsoft.VSCode",
+    "size" : 16384,
+    "uuid" : "4c4c44c9-5555-3144-a1bd-fa72a7bc0632",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/MacOS\/Code",
+    "name" : "Code",
+    "CFBundleVersion" : "1.151.1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4779180032,
+    "CFBundleIdentifier" : "com.github.Electron.framework",
+    "size" : 184942592,
+    "uuid" : "4c4c4420-5555-3144-a1aa-8c03992103b3",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Frameworks\/Electron Framework.framework\/Versions\/A\/Electron Framework",
+    "name" : "Electron Framework",
+    "CFBundleVersion" : "43.8.13"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4366319616,
+    "CFBundleShortVersionString" : "1.0",
+    "CFBundleIdentifier" : "com.github.Squirrel",
+    "size" : 98304,
+    "uuid" : "4c4c44cb-5555-3144-a1ae-a0c752205593",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Frameworks\/Squirrel.framework\/Versions\/A\/Squirrel",
+    "name" : "Squirrel",
+    "CFBundleVersion" : "1"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4365926400,
+    "CFBundleShortVersionString" : "3.1.0",
+    "CFBundleIdentifier" : "com.electron.reactive",
+    "size" : 262144,
+    "uuid" : "4c4c445c-5555-3144-a12c-20b17fefe8da",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Frameworks\/ReactiveObjC.framework\/Versions\/A\/ReactiveObjC",
+    "name" : "ReactiveObjC",
+    "CFBundleVersion" : "0.0.0"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4366843904,
+    "CFBundleShortVersionString" : "1.0",
+    "CFBundleIdentifier" : "com.electron.mantle",
+    "size" : 81920,
+    "uuid" : "4c4c447c-5555-3144-a1bc-a69cf69856b9",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Frameworks\/Mantle.framework\/Versions\/A\/Mantle",
+    "name" : "Mantle",
+    "CFBundleVersion" : "0.0.0"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4367007744,
+    "size" : 1671168,
+    "uuid" : "4c4c445a-5555-3144-a147-8c87ee644d57",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Frameworks\/Electron Framework.framework\/Versions\/A\/Libraries\/libffmpeg.dylib",
+    "name" : "libffmpeg.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4449435648,
+    "size" : 49152,
+    "uuid" : "8f739519-3786-3f38-b345-8f19ec9579bd",
+    "path" : "\/usr\/lib\/libobjc-trampolines.dylib",
+    "name" : "libobjc-trampolines.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4453203968,
+    "CFBundleShortVersionString" : "3.0",
+    "CFBundleIdentifier" : "com.apple.security.csparser",
+    "size" : 114688,
+    "uuid" : "c32078d9-eea5-3d41-bd99-3f592c45ccf7",
+    "path" : "\/System\/Library\/Frameworks\/Security.framework\/Versions\/A\/PlugIns\/csparser.bundle\/Contents\/MacOS\/csparser",
+    "name" : "csparser",
+    "CFBundleVersion" : "61901.160.44.702.12"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4453056512,
+    "size" : 32768,
+    "uuid" : "430c0880-671f-397a-9cc0-fed5a10b1e87",
+    "path" : "\/Applications\/Visual Studio Code.app\/Contents\/Resources\/app\/node_modules.asar.unpacked\/@vscode\/policy-watcher\/build\/Release\/vscode-policy-watcher.node",
+    "name" : "vscode-policy-watcher.node"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6661619712,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.CoreFoundation",
+    "size" : 5630240,
+    "uuid" : "f9299355-bb41-3a69-9dd7-fb7b89839b49",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/Versions\/A\/CoreFoundation",
+    "name" : "CoreFoundation",
+    "CFBundleVersion" : "5026.6.7.5"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6877347840,
+    "CFBundleShortVersionString" : "2.1.1",
+    "CFBundleIdentifier" : "com.apple.HIToolbox",
+    "size" : 3125536,
+    "uuid" : "e9a53288-4486-3863-895d-c846cd665113",
+    "path" : "\/System\/Library\/Frameworks\/Carbon.framework\/Versions\/A\/Frameworks\/HIToolbox.framework\/Versions\/A\/HIToolbox",
+    "name" : "HIToolbox"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6733455360,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.AppKit",
+    "size" : 24261792,
+    "uuid" : "cdec092c-f409-3277-a8d6-1afc9be13c4d",
+    "path" : "\/System\/Library\/Frameworks\/AppKit.framework\/Versions\/C\/AppKit",
+    "name" : "AppKit",
+    "CFBundleVersion" : "2685.70.102"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6657249280,
+    "size" : 734500,
+    "uuid" : "57f4e7e7-a497-38bb-a3d2-a459c622460b",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6661386240,
+    "size" : 35172,
+    "uuid" : "8bc876d3-95bb-3d23-b7cb-0948531e49eb",
+    "path" : "\/usr\/lib\/system\/libsystem_platform.dylib",
+    "name" : "libsystem_platform.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6661332992,
+    "size" : 52028,
+    "uuid" : "275d7230-23c1-32ef-b22b-14f61e30aa89",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6661079040,
+    "size" : 250616,
+    "uuid" : "abe830c7-cbe9-3fec-8f6d-97e5c691bd54",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6659534848,
+    "size" : 291392,
+    "uuid" : "7202da41-6af6-3268-9ea3-00013af42d10",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6687244288,
+    "CFBundleShortVersionString" : "6.9",
+    "CFBundleIdentifier" : "com.apple.Foundation",
+    "size" : 16672992,
+    "uuid" : "49a6a088-0b56-326b-a449-26304d8aa0fe",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Versions\/C\/Foundation",
+    "name" : "Foundation",
+    "CFBundleVersion" : "5026.6.7.5"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6837985280,
+    "CFBundleShortVersionString" : "225",
+    "CFBundleIdentifier" : "com.apple.coreservices.SharedFileList",
+    "size" : 168160,
+    "uuid" : "71aa0d12-cb6d-3a88-a9be-d7c00cf8359a",
+    "path" : "\/System\/Library\/Frameworks\/CoreServices.framework\/Versions\/A\/Frameworks\/SharedFileList.framework\/Versions\/A\/SharedFileList",
+    "name" : "SharedFileList",
+    "CFBundleVersion" : "225"
+  }
+],
+  "sharedCache" : {
+  "base" : 6656114688,
+  "size" : 6004457472,
+  "uuid" : "56043af2-8521-3289-a40c-81757c0e7d2c"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=2.0G resident=0K(0%) swapped_out_or_unallocated=2.0G(100%)\nWritable regions: Total=700.7M written=1170K(0%) resident=1170K(0%) swapped_out=0K(0%) unallocated=699.5M(100%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nCoreGraphics                        32K        2 \nDispatch continuations            48.0M        1 \nFoundation                          32K        2 \nKernel Alloc Once                   32K        1 \nMALLOC                            21.0M       12 \nMALLOC guard page                 3232K        4 \nMemory Tag 22                     64.0M        1 \nMemory Tag 253                    48.0G      469 \nMemory Tag 255                     1.4T      144 \nMemory Tag 255 (reserved)          384K        6         reserved VM address space (unallocated)\nPROTECTED_MEMORY                    16K        1 \nSTACK GUARD                       56.7M       45 \nStack                            247.5M       45 \nVM_ALLOCATE                       2480K       23 \n__AUTH                            6049K      641 \n__AUTH_CONST                      90.0M     1031 \n__CTF                               824        1 \n__DATA                            37.9M      985 \n__DATA_CONST                      41.1M     1046 \n__DATA_DIRTY                      8382K      881 \n__FONT_DATA                        2352        1 \n__LINKEDIT                       576.3M       10 \n__OBJC_RO                         79.2M        1 \n__OBJC_RW                         2600K        1 \n__TEXT                             1.4G     1068 \n__TPRO_CONST                       128K        2 \nmapped file                      242.1M       27 \npage table in kernel              1170K        1 \nshared memory                      864K       14 \n===========                     =======  ======= \nTOTAL                              1.4T     6467 \nTOTAL, minus reserved VM space     1.4T     6467 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "name" : "CrBrowserMain",
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "logWritingSignature" : "47efc8f6313cf5838fc0605fe9344042668d709f",
+  "roots_installed" : 0,
+  "bug_type" : "309",
+  "trmStatus" : 1,
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "682ef9612c2ae30e2f38d3a4",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000006
+    },
+    {
+      "rolloutId" : "6246d6a916a70b047e454124",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000010
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}
+
+Unable to gather system configuration information.

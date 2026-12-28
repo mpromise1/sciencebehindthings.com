@@ -1,0 +1,19 @@
+# ============================================================================
+# MANIM, AUDIO & VIDEO PRODUCTION FILES (DO NOT PUSH TO GITHUB PAGES)
+# ============================================================================
+finished_videos/
+media/
+__pycache__/
+*.py[cod]
+
+# Audio & Video Exports
+*.wav
+*.mp4
+*.mov
+*.m4a
+*.aac
+*.mp3
+
+# GarageBand & macOS System Files
+*.band/
+.DS_Store
