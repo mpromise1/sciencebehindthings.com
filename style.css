@@ -394,3 +394,62 @@ body {
     display: none;
   }
 }
+/* ==========================================================================
+   FIX TOP-RIGHT NAVIGATION CLIPPING ON NARROW & MOBILE SCREENS
+   ========================================================================== */
+header,
+.navbar,
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+header nav,
+.nav-links,
+.header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.95rem;
+  max-width: 100%;
+  overflow: visible;
+}
+
+header nav a,
+.nav-links a,
+.header-nav a {
+  white-space: nowrap;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.4rem;
+}
+
+/* Mobile & Tablet Breakpoint: Center brand & stack nav links cleanly */
+@media (max-width: 768px) {
+  header,
+  .navbar,
+  .site-header {
+    justify-content: center;
+    text-align: center;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  header nav,
+  .nav-links,
+  .header-nav {
+    justify-content: center;
+    gap: 0.35rem 0.75rem;
+  }
+
+  header nav a,
+  .nav-links a,
+  .header-nav a {
+    font-size: 0.84rem;
+    padding: 0.2rem 0.35rem;
+  }
+}
